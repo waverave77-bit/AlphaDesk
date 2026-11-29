@@ -7336,4 +7336,60 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'student-loan-deferment-vs-forbearance-whats-the-difference',
+    title: 'What’s the Difference Between Student Loan Deferment and Forbearance?',
+    metaTitle: 'Student Loan Deferment vs. Forbearance, Explained',
+    description:
+      'Both let you pause student loan payments — but one can quietly cost you way more in interest. Here’s how deferment and forbearance actually differ.',
+    date: '2026-11-29',
+    category: 'College Money',
+    intro:
+      'You lost a job, picked up a lighter course load, or just hit a month where rent and a loan payment can’t both happen — and your servicer offers two ways out: deferment and forbearance. They sound interchangeable, and both stop a bill from showing up in the short term, but they treat interest completely differently. Pick the wrong one without knowing that, and a temporary pause can add hundreds of dollars to what you owe.',
+    sections: [
+      {
+        heading: 'What they have in common',
+        body: 'Both deferment and forbearance let you temporarily stop making federal student loan payments without the loan going delinquent or being reported to credit bureaus as missed. Your servicer has to approve either one — you can’t just stop paying and call it deferment after the fact — and both are meant to be short-term bridges, not a permanent way to avoid repayment.\n\nThe approval process usually means filling out a form (sometimes with documentation, like proof of unemployment) and submitting it to your loan servicer directly. Until it’s approved, your regular payment is still due, so apply before you miss a payment, not after.',
+      },
+      {
+        heading: 'Deferment: interest can pause too, if your loan qualifies',
+        body: 'Deferment is the better deal when you qualify for it, because of what happens to interest. On a subsidized federal loan (and on the subsidized portion of a Direct Consolidation Loan), the government covers the interest that accrues during an approved deferment — the balance you come back to is the same one you left. Common qualifying situations include being enrolled in school at least half-time, unemployment, and documented economic hardship.\n\nThe catch: that interest subsidy only applies to subsidized loans. If you also have unsubsidized federal loans or Grad PLUS loans, interest keeps accruing on those even during deferment — it’s just not required to be paid monthly while you’re deferred.',
+      },
+      {
+        heading: 'Forbearance: payments pause, but interest never does',
+        body: 'Forbearance is the fallback when you don’t qualify for deferment, an income-driven repayment plan, or you just need payments paused faster than a deferment application can be processed. The tradeoff is that interest accrues on every federal loan type during forbearance — subsidized, unsubsidized, it doesn’t matter. There’s no government subsidy covering any of it.\n\nWhen forbearance ends, any interest you didn’t pay typically capitalizes — gets added to your principal balance — so you end up paying interest on that interest for the rest of the loan. A forbearance of a year or two on a decent-sized balance can add a meaningful chunk to what you ultimately repay, which is why servicers are supposed to present it as a last resort, not a first option.',
+      },
+      {
+        heading: 'General vs. mandatory forbearance',
+        body: 'There are two flavors. General (discretionary) forbearance is granted at your servicer’s discretion for things like financial difficulty or medical expenses, and is usually capped at 12 months per request, with a cumulative limit across the life of the loan. Mandatory forbearance is different — if you meet specific criteria (for example, serving in a medical or dental residency, or certain AmeriCorps or National Guard service), your servicer is required to grant it; it isn’t optional on their end.\n\nEither type pauses payments the same way day to day, but mandatory forbearance is worth knowing about specifically if one of those situations applies to you, since you don’t have to argue your case — you just have to prove you qualify.',
+      },
+      {
+        heading: 'The move most people miss: check income-driven repayment first',
+        body: 'Before defaulting to forbearance, it’s worth checking whether an income-driven repayment (IDR) plan gets your monthly payment down to an amount you can actually afford — sometimes as low as $0 based on income and family size. A $0 IDR payment still counts as an on-time payment, keeps interest treatment more favorable long-term than forbearance, and generally keeps you on track toward loan forgiveness programs like Public Service Loan Forgiveness. Forbearance, by contrast, generally does not count toward PSLF progress, and most deferments don’t either — with narrow exceptions like economic hardship and military deferment.\n\nIf your hardship looks like it’ll last a while rather than a month or two, switching to IDR instead of repeatedly requesting forbearance is usually the stronger long-term move.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Before applying for either, check whether an income-driven repayment plan brings your payment down to something manageable — it’s often the better option than pausing payments entirely.\n2. If you do need a pause, ask your servicer whether you qualify for deferment first — the interest subsidy on subsidized loans only applies there, not in forbearance.\n3. If you only qualify for forbearance, request just the length of time you actually need — interest keeps running the whole time.\n4. Ask about paying the accruing interest manually during any pause, even if you can’t pay the full amount — it reduces how much capitalizes into your principal afterward.\n5. If you’re working toward Public Service Loan Forgiveness, confirm with your servicer whether the pause you’re choosing counts toward your required payment count — general forbearance usually doesn’t.\n6. Private loans aren’t covered by any of these federal rules — check your promissory note or ask your lender directly what hardship options, if any, they offer.',
+      },
+    ],
+    relatedTerms: ['Credit Rating', 'Compound Interest', 'Liquidity', 'Inflation'],
+    faq: [
+      {
+        q: 'Does interest accrue during student loan deferment?',
+        a: 'Only on unsubsidized federal loans and Grad PLUS loans — the government covers interest on subsidized loans during an approved deferment. Either way, you’re not required to make payments while deferred.',
+      },
+      {
+        q: 'Does interest accrue during student loan forbearance?',
+        a: 'Yes, on every federal loan type, including subsidized loans. There’s no interest subsidy during forbearance, and unpaid interest typically capitalizes into your principal balance once forbearance ends.',
+      },
+      {
+        q: 'Which is better, deferment or forbearance?',
+        a: 'Deferment is generally better when you qualify for it, because subsidized loans don’t accrue interest during deferment. Forbearance is the fallback when you don’t qualify for deferment or an income-driven repayment plan.',
+      },
+      {
+        q: 'Does forbearance hurt your credit score?',
+        a: 'An approved forbearance itself shouldn’t hurt your credit — the loan is reported as being in authorized forbearance, not delinquent. Missing payments without an approved deferment or forbearance in place is what damages your credit.',
+      },
+    ],
+  },
 ]
