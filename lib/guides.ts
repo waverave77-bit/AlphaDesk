@@ -7392,4 +7392,60 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'credit-union-vs-bank-whats-the-difference',
+    title: 'What’s the Difference Between a Credit Union and a Bank?',
+    metaTitle: 'Credit Union vs. Bank: What Actually Changes for You',
+    description:
+      'Both hold your money and both are federally insured — but a credit union is owned by its members, not shareholders, and that one fact changes rates and fees.',
+    date: '2026-11-30',
+    category: 'Saving',
+    intro:
+      'You’re about to open your first checking account and someone tells you to "just join a credit union instead of a bank" without explaining why. The short version: a bank is a for-profit company owned by shareholders, while a credit union is a nonprofit cooperative owned by its own members — meaning you. That one structural difference quietly shapes the rates, fees, and fine print on almost everything else.',
+    sections: [
+      {
+        heading: 'Who actually owns the place holding your money',
+        body: 'A bank — Chase, Bank of America, Wells Fargo — is a for-profit corporation. It has shareholders who expect a return, and every fee, every savings rate, and every rate charged on a loan is set with those shareholders’ profit in mind.\n\nA credit union is structured completely differently: it’s a nonprofit cooperative owned by its members — the people who actually have accounts there. There are no outside shareholders demanding a return. Any money the credit union makes above its operating costs gets returned to members, usually as better savings rates, lower loan rates, or lower fees, instead of being paid out to investors.',
+      },
+      {
+        heading: 'Why credit unions call interest a "dividend"',
+        body: 'Open a savings account at a credit union and the paperwork may describe your interest as a "dividend" instead. That’s not just marketing language — it’s a legal reflection of the ownership structure. Because you’re a member-owner rather than just a customer, the credit union is technically distributing a share of its earnings to you, the same basic concept behind a company dividend, just on a much smaller, member-only scale. Functionally it behaves exactly like interest: it shows up in your account, it’s taxed the same way, and it compounds the same way.',
+      },
+      {
+        heading: 'Rates and fees: why credit unions usually win on paper',
+        body: 'Because credit unions don’t need to generate profit for outside shareholders, they tend to offer measurably better numbers on both sides of the ledger: higher average rates on savings accounts and CDs, and lower average rates on loans — auto loans, personal loans, even credit cards. Monthly maintenance fees and overdraft fees also tend to run lower at credit unions, partly because the member-owners who’d be annoyed by them have a say in the institution.\n\nThis isn’t universal — a strong online high-yield savings account from a bank can still beat a mediocre credit union’s rate — but as a general pattern across the industry, credit unions consistently out-rate banks on both deposits and loans.',
+      },
+      {
+        heading: 'You have to "join" — membership isn’t automatic',
+        body: 'The catch: you can’t just walk into any credit union and open an account the way you can at a bank. Credit unions have a "field of membership" — a specific group of people they’re legally allowed to serve. That might mean you live or work in a certain county, work for a specific employer or industry, attend a certain school, or have a family member who’s already a member.\n\nMany credit unions have widened their field of membership by partnering with an affiliated nonprofit that anyone can join for a small one-time donation, often in the $5–$25 range — effectively opening membership to the public through a legitimate, advertised path rather than a loophole.',
+      },
+      {
+        heading: 'Insurance, and the real-world tradeoffs',
+        body: 'Your money is equally safe either way. Bank deposits are insured by the FDIC; credit union deposits are insured by the NCUA — both cover up to $250,000 per depositor, per institution, per ownership category, backed by the federal government. Neither is "safer" than the other in any practical sense.\n\nWhat you sometimes give up is convenience. Credit unions have historically had fewer branches and ATMs than a national bank — though most belong to shared branching networks (letting you do business at thousands of other participating credit unions) and surcharge-free ATM networks, which narrows the gap considerably. Mobile app quality has also historically lagged behind big banks’ polished apps, though this varies a lot by credit union and has improved industry-wide.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Check whether you already qualify for a credit union through your employer, school, location, or a family member’s membership.\n2. Compare the actual savings APY and loan APRs side by side — don’t assume a credit union automatically beats every bank, especially online-only banks and HYSAs.\n3. Confirm the credit union is NCUA-insured (look for "Federally Insured by NCUA") before depositing anything.\n4. If branch access matters to you, ask whether the credit union participates in a shared branching network or a surcharge-free ATM network.\n5. Read the fee schedule for both options — monthly maintenance, overdraft, and out-of-network ATM fees vary widely even among "cheap" options.',
+      },
+    ],
+    relatedTerms: ['Dividend', 'Liquidity', 'Federal Reserve', 'Inflation', 'Compound Interest'],
+    faq: [
+      {
+        q: 'Is a credit union safer than a bank?',
+        a: 'No safer and no riskier — bank deposits are FDIC-insured and credit union deposits are NCUA-insured, both up to $250,000 per depositor, per institution. The protection is functionally identical.',
+      },
+      {
+        q: 'Can anyone join a credit union?',
+        a: 'Not automatically — credit unions have a "field of membership" based on things like where you live, work, or go to school, or a family member’s existing membership. Many have widened access by partnering with an affiliated nonprofit you can join for a small donation.',
+      },
+      {
+        q: 'Do credit unions pay interest or dividends?',
+        a: 'Legally, dividends — because members are part owners of the credit union, not just customers. Functionally it behaves exactly like bank interest: it’s taxed the same way and shows up in your account the same way.',
+      },
+      {
+        q: 'Are credit union interest rates always better than banks?',
+        a: 'Usually better on average across the industry, but not universally — a strong online high-yield savings account from a bank can beat a mediocre credit union’s rate. Always compare actual numbers rather than assuming.',
+      },
+    ],
+  },
 ]
