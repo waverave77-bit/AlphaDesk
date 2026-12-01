@@ -7448,4 +7448,60 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'charge-card-vs-credit-card-whats-the-difference',
+    title: 'What’s the Difference Between a Charge Card and a Credit Card?',
+    metaTitle: 'Charge Card vs. Credit Card: What Actually Changes',
+    description:
+      'Amex calls its cards "charge cards," not credit cards — and it’s not just branding. No carried balance, no preset limit, and a different credit score effect.',
+    date: '2026-12-01',
+    category: 'Credit',
+    intro:
+      'You’ve seen the Amex Gold or Platinum ads and noticed they’re never called "credit cards" — they’re "charge cards." That’s not just marketing language. A charge card runs on a genuinely different system than the Visa or Mastercard already in your wallet, and the difference changes how you’re required to pay, how hard it is to get approved, and even how your credit score reacts to the balance sitting on it.',
+    sections: [
+      {
+        heading: 'The core difference: no revolving balance',
+        body: 'A credit card gives you revolving credit — you can pay the minimum, carry the rest of the balance into next month, and get charged interest on whatever’s left. That flexibility is the entire product.\n\nA true charge card removes that option. You’re required to pay the full statement balance every single month, no exceptions built into the design. There’s no interest rate on a standard balance because there’s no balance left to charge interest on — you either pay it all or you’re in default. Some charge card issuers now bolt on a "Pay Over Time" feature that lets you convert specific large purchases into an installment plan with interest, which blurs the line a little — but the card’s default behavior is still pay-in-full, every month, no carrying.',
+      },
+      {
+        heading: 'No preset spending limit — but not actually unlimited',
+        body: 'Charge cards are famous for having "no preset spending limit" instead of a fixed credit limit printed on your account. That doesn’t mean you can spend without bound. The issuer sets an invisible ceiling that flexes based on your spending history, payment history, income, and how your purchases fit your normal pattern — and it can decline a transaction that’s wildly out of line with that pattern even if you’ve "never been declined before."\n\nA regular credit card is the opposite: you’re told your exact limit up front — say $5,000 — and you can see exactly how close you are to it at any time.',
+      },
+      {
+        heading: 'Fees, rewards, and who they’re built for',
+        body: 'Because a charge card issuer never collects revolving interest from you, it has to make money elsewhere — mainly through annual fees (often a few hundred dollars a year on premium charge cards) and the swipe fee it charges merchants. In exchange, charge cards tend to come loaded with stronger rewards and perks: airport lounge access, travel credits, elevated points on categories like dining or travel.\n\nA standard credit card can absolutely carry an annual fee too, but plenty of solid ones charge $0, since the issuer is counting on earning interest from at least some cardholders who carry a balance.',
+      },
+      {
+        heading: 'How each one treats your credit score',
+        body: 'Credit utilization — one of the bigger factors in your score — is normally calculated as your balance divided by your credit limit. Since a charge card has no fixed, disclosed limit, many scoring models either exclude its balance from the utilization math entirely or treat it more gently than a maxed-out credit card line — though this isn’t guaranteed across every scoring version, and some charge card issuers still report a usable limit for scoring purposes.\n\nThe bigger practical issue: charge cards generally require good-to-excellent credit to get approved in the first place, since the issuer is trusting you to pay the entire balance every month with no safety net. That makes a charge card a poor choice as someone’s very first credit product — there’s usually no history yet for the issuer to trust.',
+      },
+      {
+        heading: 'What happens if you can’t pay the full balance',
+        body: 'Missing a full payment on a charge card is not a smaller problem than missing a payment on a credit card — in some ways it’s worse. You’ll owe a late fee and the missed payment can be reported to the credit bureaus just like any other late payment, damaging your score the same way. Because the product is built around paying in full, some issuers treat a large unpaid charge card balance more aggressively than a credit card’s minimum-payment cushion would allow, sometimes restricting the account faster if the balance isn’t resolved.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. If you’re building credit for the first time, start with a standard credit card or secured card — most charge cards require existing good credit to get approved.\n2. Only consider a charge card once you’re confident you can pay the full statement balance every month without exception.\n3. Before applying, check the annual fee against the rewards you’ll realistically use — a premium charge card’s perks are only a deal if you actually use them.\n4. Ask the issuer how utilization is reported for that specific charge card before assuming it won’t affect your score.\n5. If a purchase is big enough that you might need to spread out payments, look for a card with an explicit "Pay Over Time" option rather than assuming you can just carry a balance like a regular credit card.',
+      },
+    ],
+    relatedTerms: ['Credit Rating', 'Liquidity', 'Federal Reserve', 'Inflation'],
+    faq: [
+      {
+        q: 'Is the Amex Platinum a credit card or a charge card?',
+        a: 'A charge card. American Express popularized the category, and its premium cards like the Platinum and Gold require paying the full statement balance each month rather than letting you carry a revolving balance.',
+      },
+      {
+        q: 'Can you carry a balance on a charge card?',
+        a: 'Not by default — the standard charge card design requires paying the full balance every month. Some issuers now offer a "Pay Over Time" feature on select purchases, which works more like an installment loan with interest than a true carried balance.',
+      },
+      {
+        q: 'Does a charge card affect your credit utilization the same way as a credit card?',
+        a: 'Often not — since a charge card has no fixed, disclosed limit, many scoring models handle its balance differently than a credit card’s balance-to-limit math. It varies by scoring model and issuer, so don’t assume it’s excluded without checking.',
+      },
+      {
+        q: 'Should your first card be a charge card?',
+        a: 'Usually no. Charge cards generally require good-to-excellent credit to get approved, since the issuer is trusting you to pay in full every month with no minimum-payment safety net. A standard or secured credit card is the more realistic starting point.',
+      },
+    ],
+  },
 ]
