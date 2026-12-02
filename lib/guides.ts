@@ -7504,4 +7504,60 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'what-is-a-pod-beneficiary-on-a-bank-account',
+    title: 'What Is a POD Beneficiary, and Should You Add One to Your Bank Account?',
+    metaTitle: 'POD Beneficiary on a Bank Account: What It Is and How It Works',
+    description:
+      'A payable-on-death beneficiary lets someone you name skip probate entirely and claim your account directly. Here’s how it actually works, free, in five minutes.',
+    date: '2026-12-02',
+    category: 'Saving',
+    intro:
+      'Your bank’s app has a setting buried in account preferences called "beneficiaries" or "payable on death," and almost nobody touches it before they’re forced to think about it. It takes about five minutes, costs nothing, and determines whether whoever you’d want to have your money gets it in days — or waits months for a court to sort it out.',
+    sections: [
+      {
+        heading: 'What a POD designation actually does',
+        body: 'Payable-on-death (POD) — sometimes labeled "in trust for" (ITF) or a "Totten trust" depending on the bank and state — is a simple instruction attached to a bank account: if the account owner dies, the named beneficiary can claim whatever is in the account directly from the bank, without it passing through probate first.\n\nProbate is the court process that settles an estate when someone dies — validating a will (or figuring out who inherits if there isn’t one), paying off debts, and distributing what’s left. It can take months, sometimes over a year, and often comes with court fees and legal costs that eat into the estate. A POD beneficiary skips all of that for that specific account. Show the bank a death certificate and ID, and the money is theirs, usually within days.',
+      },
+      {
+        heading: 'While you’re alive, the beneficiary has zero rights to the account',
+        body: 'Naming someone as a POD beneficiary doesn’t give them any access, visibility, or claim on the account while you’re still alive. They can’t see the balance, can’t withdraw a dollar, and the bank won’t even confirm to them that they’re listed. The designation is completely dormant until it’s triggered by your death — which is the opposite of adding someone as a joint owner, who gets full access immediately.\n\nIt’s also fully revocable. You can add, remove, or change a POD beneficiary at any time, for any reason, without needing their permission or even telling them. Most banks let you do it in a few clicks through online banking.',
+      },
+      {
+        heading: 'A POD beneficiary overrides your will — for that account',
+        body: 'This is the detail that trips people up. If your will says your savings should be split evenly between two siblings, but the account itself has a POD beneficiary naming only one of them, the one named on the account gets the entire balance. The will’s instructions never apply to that account at all, because the account never becomes part of the probate estate the will controls.\n\nBeneficiary designations — on bank accounts, retirement accounts, and life insurance policies — generally take priority over a will across the board. It’s a common and avoidable mistake: writing a will years after setting up an old POD designation and forgetting the two no longer match. Whenever you update a will, it’s worth checking every account for a stale beneficiary too.',
+      },
+      {
+        heading: 'Multiple beneficiaries, minors, and joint accounts',
+        body: 'Most banks let you name more than one POD beneficiary on a single account, and typically split the balance evenly among everyone listed unless the bank offers a way to set specific percentages — policies vary, so ask directly if you want an uneven split. You can usually also name a contingent (backup) beneficiary, who only inherits if your primary beneficiary has also died.\n\nNaming a minor as a POD beneficiary doesn’t mean a child gets handed a debit card the day you die — banks won’t release funds directly to a minor. Instead, a court-appointed guardian or custodian typically has to manage the money until the child reaches the age of majority in that state. If you specifically want a minor to inherit cleanly, ask the bank how they handle it, or consider naming a trusted adult instead.\n\nOn a joint account, the surviving joint owner takes the money first — a POD designation only ever kicks in if there are no surviving joint owners left, since a joint owner already has full legal ownership of the whole balance, not just a share waiting to be inherited.',
+      },
+      {
+        heading: 'It can also help your FDIC coverage',
+        body: 'Standard FDIC insurance protects up to $250,000 per depositor, per bank, per ownership category. Adding POD beneficiaries can move an account into a different insurance category that extends additional coverage based on the number of named beneficiaries — which matters if you’re keeping a balance anywhere near that $250,000 ceiling at one bank. The exact formula has changed in recent years, so don’t do the math yourself from an old article — ask your bank or check the FDIC’s own coverage calculator for how your specific account and beneficiaries are treated.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Log into your bank’s app or site and look for "beneficiaries" or "payable on death" in account settings — or ask a teller if you can’t find it.\n2. Name at least one primary beneficiary, and a contingent one if the bank allows it.\n3. If your intended beneficiary is a minor, ask the bank how they handle it before assuming it works like naming an adult.\n4. Check that your POD beneficiaries actually match what you want and what your will (if you have one) assumes — the account wins if they conflict.\n5. Revisit your beneficiaries after any major life change — marriage, divorce, a new sibling, a falling-out — since most people set this once and never look at it again.\n6. If you also have a brokerage or investment account, ask about its equivalent — usually called "transfer on death" (TOD) — since it isn’t automatically the same beneficiary as your bank account.',
+      },
+    ],
+    relatedTerms: ['Liquidity', 'Federal Reserve', 'Counterparty Risk', 'Inflation'],
+    faq: [
+      {
+        q: 'What happens to a bank account with no POD beneficiary when the owner dies?',
+        a: 'It becomes part of the deceased’s probate estate, meaning a court has to process it — validating the will or determining heirs, settling debts, and distributing what’s left — before anyone can access the money. That can take months, even for a small balance.',
+      },
+      {
+        q: 'Can a POD beneficiary access the account before the owner dies?',
+        a: 'No. A POD beneficiary has no rights to the account while the owner is alive — no visibility, no withdrawal access, nothing. The designation only activates after death, once the bank is shown a death certificate and ID.',
+      },
+      {
+        q: 'Does a POD beneficiary override instructions in a will?',
+        a: 'Yes, for that specific account. Beneficiary designations on bank accounts, retirement accounts, and life insurance generally take priority over whatever a will says, so a mismatch between the two means the account’s designation wins.',
+      },
+      {
+        q: 'Is it free to add a POD beneficiary to a bank account?',
+        a: 'Yes — virtually every bank and credit union lets you add, change, or remove POD beneficiaries at no cost, usually through online banking or a short form, without needing a lawyer or a will.',
+      },
+    ],
+  },
 ]
