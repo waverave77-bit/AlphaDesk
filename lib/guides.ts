@@ -7560,4 +7560,56 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'revolving-credit-vs-installment-credit-whats-the-difference',
+    title: 'Revolving Credit vs. Installment Credit: What’s the Difference?',
+    metaTitle: 'Revolving Credit vs. Installment Credit: What Actually Changes',
+    description:
+      'Credit cards and loans build your credit score in different ways. Here’s how revolving and installment credit actually work — and why your score cares about the mix.',
+    date: '2026-12-03',
+    category: 'Credit',
+    intro:
+      'Your credit report sorts every account you have into one of two buckets: revolving or installment. A credit card is one. A car loan is the other. They sound like a technicality, but they’re scored differently, they affect your utilization differently, and mixing them up is how people end up confused about why paying off a loan didn’t boost their score the way paying down a card did.',
+    sections: [
+      {
+        heading: 'Revolving credit: a limit you can borrow against again and again',
+        body: 'Revolving credit gives you a credit limit — a ceiling, not a fixed loan amount — and you can borrow against it, pay it down, and borrow again indefinitely as long as the account stays open. Credit cards are the classic example; store cards and personal lines of credit work the same way.\n\nThere’s no fixed payoff date and no fixed monthly payment amount. Your minimum payment moves depending on your balance, and the account can, in theory, last forever if you keep paying at least the minimum and the issuer keeps renewing it. The defining feature is that the balance goes up and down — it "revolves."',
+      },
+      {
+        heading: 'Installment credit: a fixed amount, a fixed schedule, a finish line',
+        body: 'Installment credit is the opposite shape. You borrow one fixed amount upfront — a car loan, a student loan, a personal loan, a mortgage — and pay it back in equal (or near-equal) payments over a set schedule until the balance hits zero and the account closes. No repeat borrowing, no fluctuating limit. Once it’s paid off, it’s done, and the account eventually drops off your report as a closed account in good standing.\n\nThis is why a car loan payment is the same amount every month while a credit card minimum payment changes — one has a fixed end date baked in from day one, the other doesn’t.',
+      },
+      {
+        heading: 'Why your score treats them differently',
+        body: 'Utilization — how much of your available credit you’re using — is calculated almost entirely from revolving accounts, and it’s roughly 30% of a FICO score, the second-biggest factor after payment history (roughly 35%). Maxing out a credit card tanks your utilization and your score fast, even if you pay it off in full every month, because issuers typically report the balance as of your statement closing date.\n\nInstallment loans don’t get hit with a utilization penalty the same way. A $30,000 car loan you’ve paid down to $25,000 doesn’t register as "83% utilized" the way a near-maxed credit card does — scoring models mostly just want to see that you’re making the fixed payments on time. That’s the real-world effect people notice: paying down a credit card balance can move your score within a billing cycle, while paying down an installment loan barely moves it at all until the account changes status entirely (like closing).',
+      },
+      {
+        heading: 'The "credit mix" myth, and the one that’s actually true',
+        body: 'Credit mix — having both revolving and installment accounts — is a real factor, but it’s a small one, worth roughly 10% of a FICO score. It is not worth opening a loan you don’t need, or carrying a credit card balance you could pay off, just to diversify your file. The other 90% (payment history, utilization, length of history, new credit) will always matter more.\n\nWhat is true, and trips people up: closing your only installment loan or your only credit card can cause a small, temporary dip — not because paying off debt is bad, but because scoring models briefly see a thinner, less-established file. That dip is normal, usually small, and not a reason to avoid paying off debt you can afford to pay off. The lasting benefits — no more interest, a lower debt-to-income ratio — outweigh a few temporary points almost every time.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Know which bucket each of your accounts falls into — credit cards and lines of credit are revolving; car loans, student loans, and personal loans are installment.\n2. Keep revolving utilization low — under 30%, ideally under 10% — since it’s weighted heavily and updates fast.\n3. Don’t judge an installment loan’s "utilization" the way you would a credit card — steady on-time payments matter far more than the remaining balance.\n4. Don’t open a loan or keep a balance purely for "credit mix" — it’s only about 10% of your score and rarely worth the cost.\n5. Expect a small, temporary dip when you pay off and close your only loan or your only card — it’s normal and not a reason to avoid paying off debt.',
+      },
+    ],
+    relatedTerms: ['Credit Rating', 'Leverage', 'Liquidity', 'Federal Reserve'],
+    faq: [
+      {
+        q: 'Is a credit card revolving or installment credit?',
+        a: 'Revolving. You have a credit limit you can borrow against, pay down, and borrow against again indefinitely, with no fixed payoff date — unlike an installment loan, which is a single fixed amount repaid on a set schedule.',
+      },
+      {
+        q: 'Does paying off a car loan help your credit score as much as paying off a credit card?',
+        a: 'Not in the same way. Paying down a maxed-out credit card can move your score quickly because utilization is roughly 30% of a FICO score and updates every billing cycle. Paying down an installment loan mostly just adds to your on-time payment history — real, but slower-moving.',
+      },
+      {
+        q: 'Is it bad to only have revolving credit, like just credit cards?',
+        a: 'Not disqualifying, but credit mix (having both revolving and installment accounts) is worth roughly 10% of a FICO score. It’s a minor factor — not worth taking out a loan you don’t need just to add it.',
+      },
+      {
+        q: 'Why did my score drop a little after I paid off my only loan?',
+        a: 'Closing your only installment account (or your only credit card) can cause a small, temporary dip because your file looks thinner to scoring models for a while. It usually fades within a few months and isn’t a reason to avoid paying off debt you can afford to pay off.',
+      },
+    ],
+  },
 ]
