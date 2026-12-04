@@ -7612,4 +7612,61 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'do-you-have-to-pay-taxes-on-sports-betting-or-gambling-winnings',
+    title: 'Do You Have to Pay Taxes on Sports Betting or Gambling Winnings?',
+    metaTitle: 'Taxes on Sports Betting & Gambling Winnings, Explained',
+    description:
+      'Yes — every dollar you win on DraftKings, FanDuel, or at a casino is taxable, even without a form. Here’s when you get a W-2G, the withholding, and the loss-deduction catch.',
+    date: '2026-12-04',
+    category: 'Paychecks & Taxes',
+    intro:
+      'You hit a parlay, cashed out $340, and never got a tax form for it — so it feels like free money. It isn’t. The IRS treats gambling winnings as taxable income the moment you win them, whether that’s $20 on a same-game parlay or $20,000 at a casino, and whether or not anyone sends you paperwork. Here’s what’s actually owed, when a form shows up, and the one misunderstanding that costs people the most.',
+    sections: [
+      {
+        heading: 'Every dollar you win is taxable — even without a form',
+        body: 'Gambling winnings count as taxable income under federal law, full stop. That includes sports betting apps, daily fantasy contests, casino games, lottery tickets, poker, and online betting of any kind. You\'re supposed to report winnings on your tax return as "other income" even if the amount is small and even if the platform never sends you a tax form at all.\n\nThis trips people up because most other income sources (a job, a bank account paying interest) come with a form automatically. Gambling doesn\'t work that way below certain thresholds — the absence of a form doesn\'t mean the IRS doesn\'t expect you to report it.',
+      },
+      {
+        heading: 'When you\'ll actually get a W-2G',
+        body: 'A payer is required to send you Form W-2G — and a copy to the IRS — once your win crosses specific thresholds that vary by game. The general rule for most sports betting and similar wagers is winnings of $600 or more where the payout is at least 300 times the amount wagered. Slot machines and bingo have their own lower dollar threshold, keno has a higher one, and poker tournaments have their own cutoff too.\n\nThe 300-times detail matters: a lot of sportsbook payouts are well under 300x the stake even when the dollar amount is large, so you can genuinely win a few thousand dollars on a bet and never receive a W-2G. That doesn\'t erase the tax bill — it just means the paperwork trail is thinner and tracking it is on you.',
+      },
+      {
+        heading: 'The withholding you might see vanish from a big win',
+        body: 'On sufficiently large wins, the payer doesn\'t just report the income — they withhold federal tax from it immediately, similar to how an employer withholds from a paycheck. For wins big enough to trigger this (generally the same large-payout, high-multiple situations that trigger a W-2G), the standard federal withholding rate is 24%, taken off the top before you ever see the money.\n\nThat withholding is an estimate, not your final bill. Depending on your total income for the year, you might get some of it back as a refund when you file — or owe more on top of it, if the win pushed your total income higher than what was withheld for.',
+      },
+      {
+        heading: 'Can you deduct your losses? Only if you itemize, and only up to what you won',
+        body: 'Yes, losing bets are deductible — but with two real restrictions that disqualify most young filers. First, you can only deduct gambling losses if you itemize deductions on Schedule A instead of taking the standard deduction. Since the standard deduction is a healthy five-figure amount, most people early in their filing life — especially anyone without a mortgage or large charitable giving to stack on top — come out ahead taking the standard deduction anyway, which means the loss deduction does nothing for them in practice.\n\nSecond, even if you do itemize, your deductible losses can\'t exceed your reported winnings for the year. You cannot use gambling losses to create a net loss that offsets your paycheck or other income — the deduction only cancels out gambling income, dollar for dollar, at most.',
+      },
+      {
+        heading: 'Why "I only broke even" isn\'t how the IRS sees it',
+        body: 'This is the misunderstanding that costs people the most. Say you placed bets all year, won $4,000 on a few big hits, and lost $3,700 on everything else — netting $300 for the whole year. It feels like you should owe tax on $300. You don\'t get to net it that way on your tax return.\n\nYou report the full $4,000 as income. The $3,700 in losses is a separate deduction, subject to the itemizing rule above. If you take the standard deduction, as most people do, you\'re taxed on the full $4,000 with no offset at all — a very different number than the $300 your bankroll actually grew. Track your wins and losses separately all year so this doesn\'t surprise you in April.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Report every dollar of gambling or sports betting winnings as income, even if you never received a W-2G.\n2. Expect a W-2G only above specific thresholds (commonly $600+ and 300x your wager for sports bets) — but owe tax regardless of whether one arrives.\n3. If a big win came with 24% withheld automatically, remember that\'s an estimate, not your final tax bill.\n4. Only count on deducting losses if you plan to itemize instead of taking the standard deduction — and even then, only up to what you won.\n5. Keep your own log of bets, dates, and amounts won and lost. The platform\'s app history helps, but your own record is what backs you up if you\'re ever asked.\n6. Check your state\'s rules separately — some states tax gambling winnings differently than the federal government, and a few don\'t allow a loss deduction at all even if you itemize federally.',
+      },
+    ],
+    relatedTerms: ['Federal Reserve', 'Inflation', 'Credit Rating', 'Liquidity'],
+    faq: [
+      {
+        q: 'Do I owe taxes if I won less than $600 on a sports betting app?',
+        a: 'Yes. The $600 (and 300x wager) threshold only determines when the payer sends you a W-2G form — it doesn\'t set a minimum for what\'s taxable. Every dollar of gambling winnings is reportable income regardless of amount.',
+      },
+      {
+        q: 'Does DraftKings or FanDuel report my winnings to the IRS?',
+        a: 'Only above certain thresholds, which trigger a W-2G. Many individual payouts fall below that threshold even when the total dollar amount is meaningful, so the absence of a form from the app doesn\'t mean the IRS doesn\'t expect the income reported.',
+      },
+      {
+        q: 'Can I just report my net profit instead of my total winnings?',
+        a: 'No. You must report your full winnings as income and, separately, claim losses as an itemized deduction (capped at your winnings) if you itemize. Netting winnings and losses together into one smaller number is not how the IRS requires it to be reported.',
+      },
+      {
+        q: 'What if I lost more than I won for the year?',
+        a: 'You still owe tax on whatever you won in individual sessions — gambling losses can never be deducted beyond your winnings, and they can\'t offset your job income or other earnings. A losing year overall doesn\'t erase a tax bill on the wins within it.',
+      },
+    ],
+  },
 ]
+
