@@ -7668,5 +7668,61 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'are-you-liable-for-fraud-on-your-debit-card-regulation-e',
+    title: 'Are You Liable for Fraud on Your Debit Card? What Regulation E Actually Covers',
+    metaTitle: 'Debit Card Fraud Liability: What Regulation E Covers',
+    description:
+      'A stolen debit card can legally cost you up to $500 — or more — depending on how fast you report it. Here’s how Regulation E’s liability tiers actually work.',
+    date: '2026-12-05',
+    category: 'Saving',
+    intro:
+      'Someone used your debit card number to buy something you didn’t buy, and now you’re staring at your balance wondering how much of that is actually your problem. The honest answer: under federal law, it depends entirely on how fast you report it — the gap between acting within two days and waiting two months is the difference between losing $50 and losing everything taken from the account.',
+    sections: [
+      {
+        heading: 'The three liability tiers under Regulation E',
+        body: 'Federal law — specifically Regulation E, which implements the Electronic Fund Transfer Act — sets a sliding scale for how much you can be forced to pay for debit card transactions you didn’t authorize, and the only variable that matters is how quickly you report the problem.\n\nReport a lost or stolen card within two business days of discovering it’s gone, and your liability is capped at $50, regardless of how much was actually taken. Wait longer than two business days but still report within 60 days of your bank statement being sent, and the cap jumps to $500. Miss that 60-day window entirely, and you can be on the hook for the full amount taken after that point, with no legal ceiling at all.\n\nThe clock doesn’t start when the fraud happens — it starts when you find out about it, or when the statement showing it is sent, whichever applies. That’s why checking your account regularly matters more than people think: your reaction time, not the fraud itself, is what determines your liability.',
+      },
+      {
+        heading: 'Lost or stolen card vs. a stolen card number — a different rule applies',
+        body: 'The $50/$500/unlimited tiers above are specifically for a card that was physically lost or stolen. If your card never left your wallet but someone still got your card number — through a skimmer, a data breach, or a phishing text — a slightly different part of Regulation E applies.\n\nIn that scenario, you generally have 60 days from the date your statement was sent to report the unauthorized transaction. Catch it and report it inside that window, and your liability for transfers made after you notify the bank is $0 — you’re only exposed for whatever happened before you noticed, and even that is capped at $50 if you report within two business days of discovering it. Miss the full 60-day window, and unlimited liability can apply to everything after it, just like the lost-card scenario.\n\nEither way, the pattern repeats: the law rewards speed and punishes silence.',
+      },
+      {
+        heading: 'Why your real-world liability is probably $0 anyway',
+        body: 'Here’s the part that confuses people: Visa and Mastercard, the two networks behind the vast majority of debit cards, both run voluntary "zero liability" policies that go further than Regulation E requires. Report unauthorized use promptly and most major banks will cover the full loss, not just whatever the federal minimum allows.\n\nThe catch is the word voluntary. Zero liability is a business policy, not a law — it can exclude certain transaction types, and a bank can fall back to the legal minimum if it decides your case doesn’t qualify, like if it finds you were grossly negligent with your PIN. Call your specific bank and ask what their zero liability policy actually promises before you assume you’re fully covered.',
+      },
+      {
+        heading: 'Debit vs. credit card fraud: credit cards protect you differently',
+        body: 'Credit cards get their baseline protection from a different law — the Fair Credit Billing Act — and it works in your favor in one important way: liability for unauthorized credit card charges is capped at $50 no matter when you report it, with no 60-day cliff into unlimited exposure the way debit cards have.\n\nBut the bigger practical difference isn’t the legal cap — it’s whose money is at risk while the dispute gets sorted out. Fraud on a credit card freezes a line of credit that was never your cash to begin with. Fraud on a debit card can drain your actual checking account balance immediately, which means rent, autopay, and your own bills can bounce while you wait for your bank to investigate and return the money. That’s a real argument for using a credit card over a debit card for everyday purchases, especially online — the inconvenience of fraud lands very differently depending on which one gets compromised.',
+      },
+      {
+        heading: 'What happens after you report it',
+        body: 'Once you notify your bank of an unauthorized transaction, Regulation E requires them to investigate — typically within 10 business days for most transactions, though the window can stretch longer for new accounts or certain transaction types. If the investigation runs past 10 business days, the bank generally has to credit the disputed amount back to your account provisionally while they finish looking into it, so you’re not stuck for weeks with less money than you should have.\n\nIf the investigation confirms the transaction was unauthorized, that provisional credit becomes permanent and the bank will usually issue you a new card and account number. If they decide otherwise, they have to tell you why — which is a good reason to keep any evidence, like messages or receipts, proving you weren’t the one who made the purchase.',
+      },
+      {
+        heading: 'Your checklist if your debit card is compromised',
+        body: '1. Call your bank’s fraud line immediately — the number on the back of your card, never a number from a text or email claiming to be your bank.\n2. Ask them to freeze or cancel the card and issue a new one with a new number.\n3. Request written confirmation of when you reported it — this is your proof for the Regulation E deadlines.\n4. Review your last couple of statements for any other transactions you don’t recognize, not just the one that caught your attention.\n5. Change your online banking password and PIN, especially if a phishing scam or reused password was involved.\n6. Follow up if you don’t see a provisional credit within about 10 business days — you’re entitled to ask where the investigation stands.',
+      },
+    ],
+    relatedTerms: ['Liquidity', 'Counterparty Risk', 'Federal Reserve', 'Credit Rating'],
+    faq: [
+      {
+        q: 'Is a debit card riskier to use online than a credit card?',
+        a: 'Legally and practically, yes. Credit card fraud liability is capped at $50 no matter what, and the money at risk is the card issuer’s, not yours. Debit card fraud can pull directly from your checking account and, if you report late, can carry no legal cap at all.',
+      },
+      {
+        q: 'How long do I have to report debit card fraud?',
+        a: 'Report within two business days of discovering a lost or stolen card to cap your liability at $50. Within 60 days of your statement, the cap rises to $500. After 60 days, you can lose everything taken past that point — act as soon as you notice anything wrong.',
+      },
+      {
+        q: 'Will my bank cover 100% of debit card fraud?',
+        a: 'Often yes, thanks to Visa’s and Mastercard’s voluntary zero liability policies — but that’s a bank and network policy, not a federal guarantee. Confirm your specific bank’s zero liability terms rather than assuming they match the legal minimums.',
+      },
+      {
+        q: 'Does disputing a debit card charge hurt my credit score?',
+        a: 'No. Reporting unauthorized debit card activity is a fraud claim, not a credit inquiry or missed payment, so it has no direct effect on your credit score.',
+      },
+    ],
+  },
 ]
 
