@@ -7780,5 +7780,61 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'what-is-a-car-title-loan-why-are-they-so-risky',
+    title: 'What Is a Car Title Loan, and Why Are They So Risky?',
+    metaTitle: 'Car Title Loans Explained: The Real APR and Repossession Risk',
+    description:
+      'A title loan hands you cash in minutes against your car’s title — no credit check needed. Here’s the real APR, the repossession risk, and safer options.',
+    date: '2026-12-07',
+    category: 'Credit',
+    intro:
+      'Your car is paid off and sitting in the driveway, you need a few hundred dollars by Friday, and a title loan shop promises cash in twenty minutes with no credit check — just hand over the title. The cash really does show up that fast. What the sign out front doesn’t mention is that your car is now the thing standing between you and the debt, and the loan is structured in a way that makes it hard to pay off in one shot.',
+    sections: [
+      {
+        heading: 'What a car title loan actually is',
+        body: 'A title loan is a short-term loan where you temporarily hand over your vehicle’s title — the legal document proving you own it — as collateral. You keep driving the car while you repay, but the lender holds the title (and sometimes a spare key) until the loan is paid off. Most lenders don’t check your credit or income at all, because they’re not really lending against your ability to repay — they’re lending against your car.\n\nLoan amounts are usually based on a percentage of the car’s resale value, commonly somewhere in the 25%–50% range, and you typically need to own the vehicle outright (no existing loan still attached to the title) to qualify. Terms are short — often 15 to 30 days for a single-payment title loan, though some states allow longer installment versions.',
+      },
+      {
+        heading: 'The math the sign out front doesn’t show',
+        body: 'Like a payday loan, a title loan is usually quoted as a flat monthly fee rather than an interest rate — something like 25% of the amount borrowed per month. Said out loud, 25% sounds almost manageable. Converted to an annual percentage rate (APR), the standard way to compare any two loans, that same fee works out to roughly 300% APR — and in states with fewer rate caps, effective APRs well above that aren’t unusual.\n\nFor comparison, even a high-rate credit card is typically somewhere around 20–30% APR. A title loan can cost ten times that for borrowing against an asset you already fully own.',
+      },
+      {
+        heading: 'The part that makes this different from a payday loan: repossession',
+        body: 'A payday loan is unsecured — if you can’t pay, the lender can hurt your credit and send you to collections, but they can’t take your stuff. A title loan is secured by your car, which means default has a much more immediate consequence: the lender can repossess and sell your vehicle to recover what you owe, often without having to go to court first, depending on the state.\n\nThe Consumer Financial Protection Bureau has found that a meaningful share of single-payment title loan borrowers — research has put it at roughly one in five — end up having their vehicle repossessed after failing to repay in full. For most borrowers, that car isn’t a luxury — it’s how they get to the job that would’ve let them repay the loan in the first place, which is exactly what makes repossession so damaging.',
+      },
+      {
+        heading: 'Why rolling over the loan is the default, not the exception',
+        body: 'The loan is due in full, in one lump sum, in two to four weeks — but most people take one out specifically because they don’t have that cash available in the first place. When the due date arrives and the money still isn’t there, many lenders offer a "renewal" or "rollover": pay just the monthly fee, and push the full principal out another term for another fee.\n\nThat’s the mechanism that turns one emergency loan into months of fees without the balance ever shrinking — the same dynamic that makes payday loans a trap, just with your car title held as collateral instead of a postdated check.',
+      },
+      {
+        heading: 'Where title loans are legal, and the one federal protection that applies everywhere',
+        body: 'Title lending is regulated state by state, not federally, so the rules vary enormously. Some states cap the APR or ban single-payment title loans outright; others place few limits on fees or loan structure, which is why the exact same loan can be dramatically cheaper — or simply unavailable — just across a state line.\n\nOne group gets a federal rate cap regardless of state: under the Military Lending Act, active-duty servicemembers and their dependents can’t legally be charged more than a 36% "military APR" on title loans and several other short-term credit products — a fraction of the rate a civilian in the same state might be quoted.',
+      },
+      {
+        heading: 'Your checklist before you ever hand over a title',
+        body: '1. Calculate the real APR yourself — multiply the quoted monthly fee rate by 12 to see the annualized cost before you sign anything.\n2. Check whether a credit union near you offers a small personal loan or Payday Alternative Loan (PAL) — federally capped at 28% APR, a fraction of a typical title loan.\n3. Ask whether your state even allows single-payment title loans — some don’t, and a lender skirting that rule is a red flag on its own.\n4. Price out simply selling the car yourself (or a less essential asset) versus borrowing against it — selling it outright is almost always the cheaper way to turn it into cash.\n5. If you’re already in a title loan, plan full repayment before the due date — a rollover is what turns a one-time fee into a recurring one.\n6. If you’re active-duty military or a dependent, know the Military Lending Act caps your rate at 36% — a lender charging more than that to you is breaking federal law.',
+      },
+    ],
+    relatedTerms: ['Credit Rating', 'Leverage', 'Liquidity', 'Federal Reserve'],
+    faq: [
+      {
+        q: 'What APR do car title loans actually charge?',
+        a: 'Title loans are usually quoted as a flat monthly fee, commonly around 25% of the amount borrowed. Annualized for comparison the way any other loan would be, that typically works out to roughly 300% APR, and sometimes higher in states with fewer rate caps.',
+      },
+      {
+        q: 'Can you lose your car with a title loan?',
+        a: 'Yes. A title loan is secured by your vehicle, so if you default, the lender can repossess and sell it to recover what you owe — often without going to court first, depending on the state. Research from the CFPB has found roughly one in five single-payment title loan borrowers ends up having their car repossessed.',
+      },
+      {
+        q: 'Do title loans check your credit?',
+        a: 'Usually not. Title lenders base the loan on your car’s resale value rather than your credit score or income, which is exactly why they market to people who might not qualify for a traditional loan — and why the trade-off is your vehicle as collateral instead.',
+      },
+      {
+        q: 'Is there a safer alternative to a car title loan?',
+        a: 'A credit union Payday Alternative Loan (PAL) or small personal loan is usually far cheaper — federally capped at 28% APR for a PAL versus roughly 300% APR for a typical title loan — and neither puts your car at risk of repossession.',
+      },
+    ],
+  },
 ]
 
