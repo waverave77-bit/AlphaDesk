@@ -7836,5 +7836,61 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'do-you-pay-taxes-on-an-inheritance',
+    title: 'Do You Pay Taxes on an Inheritance?',
+    metaTitle: 'Do You Pay Taxes on an Inheritance? Federal, State & IRA Rules',
+    description:
+      'Inheriting money usually isn’t taxable income — but inherited retirement accounts, state inheritance taxes, and sold stock each play by different rules.',
+    date: '2026-12-08',
+    category: 'Paychecks & Taxes',
+    intro:
+      'A grandparent dies and leaves you cash, a brokerage account, or a share of a 401(k), and your first instinct is to brace for a tax bill. Good news first: in almost every case, the inheritance itself isn’t income you owe federal tax on. The fine print is that a few specific pieces — inherited retirement accounts, a handful of state-level taxes, and what happens later if you sell what you inherited — follow their own separate rules.',
+    sections: [
+      {
+        heading: 'The short answer: receiving an inheritance usually isn’t taxable income',
+        body: 'The IRS doesn’t treat an inheritance as income to the person receiving it. Cash, a car, a house, a brokerage account — you don’t report it on your tax return, and you don’t owe income tax just for inheriting it. That surprises people because gifts and inheritances feel like they should work the same way wages do, but the tax code specifically carves them out.\n\nAny estate tax that applies gets settled by the estate itself — using the deceased person’s assets — before anything is distributed to you. By the time money or property actually reaches your hands, that part is already done. You’re receiving what’s left, not a taxable event of your own.',
+      },
+      {
+        heading: 'Where federal estate tax actually applies (almost never)',
+        body: 'The federal estate tax only kicks in on estates worth more than a very high exemption amount — a threshold that sits in the tens of millions of dollars per person and is adjusted for inflation. Recent tax legislation pushed that exemption even higher starting in 2026, putting it well out of reach for the overwhelming majority of families. Because the exemption is so large, fewer than 1 in 1,000 estates nationally ever owes federal estate tax at all.\n\nAnd even when an estate is large enough to owe it, the tax is paid by the estate before distribution — not billed separately to each heir. If you’re inheriting from a typical family, federal estate tax is not something you need to plan around.',
+      },
+      {
+        heading: 'State inheritance and estate taxes: the real exception to watch for',
+        body: 'A small number of states still charge their own inheritance tax — a tax on the person receiving the money, based on how closely you were related to the deceased. Close relatives (spouses, often children) are usually exempt or taxed at low rates; more distant relatives and non-relatives can owe more. Separately, a different handful of states charge their own estate tax — paid by the estate, like the federal version, but often with a much lower exemption threshold than the federal one, sometimes only $1–2 million.\n\nWhich state matters here is generally the one the deceased person lived in (or owned property in), not where you live. If you’re inheriting from someone in one of these states, it’s worth checking that state’s specific rules rather than assuming the federal exemption is the only number that matters.',
+      },
+      {
+        heading: 'Step-up in basis: why inherited stock resets its tax clock',
+        body: 'If you inherit stock, a house, or other appreciated property, your cost basis — the number used to calculate taxable gain when you eventually sell — usually resets to the asset’s fair market value on the date the original owner died. This is called a "step-up in basis," and it can erase decades of built-in capital gains.\n\nSay a grandparent bought stock years ago for $10 a share, and it’s worth $400 a share when they pass away. Your basis becomes $400, not $10. If you sell it soon after inheriting, you owe tax only on any gain above $400 a share — the $390 of appreciation that happened during their lifetime simply isn’t taxed to you. You only start owing capital gains tax on growth that happens after you inherit it.',
+      },
+      {
+        heading: 'Inherited retirement accounts and life insurance follow different rules',
+        body: 'Retirement accounts are the big exception to "inheritances aren’t taxed." A traditional IRA or 401(k) was funded with money nobody ever paid income tax on — so when you inherit one, withdrawals are taxed to you as ordinary income, same as they would’ve been for the original owner. Since the SECURE Act, most non-spouse beneficiaries must empty an inherited retirement account within 10 years of the original owner’s death, rather than stretching withdrawals over their own lifetime — a rule worth knowing before you let the account sit untouched. A surviving spouse generally has more flexible options, including treating the account as their own.\n\nInherited Roth IRA money is different again: because the original owner already paid tax on contributions, qualified withdrawals are typically tax-free to you — though the 10-year emptying rule can still apply. Life insurance death benefits are usually not taxable income to the beneficiary at all, regardless of the payout size.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Don’t report the inheritance itself as income — in almost all cases, it isn’t taxable to you.\n2. Check whether the deceased lived in one of the handful of states with its own inheritance or estate tax, since those rules are separate from the federal exemption.\n3. If you inherit stock or property, find out its fair market value on the date of death — that’s your new (stepped-up) cost basis for any future sale.\n4. If you inherit a traditional IRA or 401(k), plan around the 10-year withdrawal rule rather than letting it sit untouched — and remember withdrawals count as ordinary income.\n5. If you inherit a Roth IRA, confirm you’re taking qualified withdrawals so the money comes out tax-free.\n6. For a large or complicated estate, loop in a tax professional before assuming any of the above applies cleanly to your situation.',
+      },
+    ],
+    relatedTerms: ['Stock', 'Roth IRA', '401(k)', 'Dividend', 'Portfolio'],
+    faq: [
+      {
+        q: 'Do I have to pay income tax on money I inherit?',
+        a: 'Generally no. The IRS doesn’t count an inheritance as taxable income to the person receiving it. Any estate tax owed is settled by the estate itself before you ever receive your share.',
+      },
+      {
+        q: 'What is step-up in basis?',
+        a: 'When you inherit stock or property, your cost basis typically resets to its fair market value on the date the original owner died — erasing any capital gains that built up during their lifetime. You only owe tax on gains that happen after you inherit it.',
+      },
+      {
+        q: 'Do all states have an inheritance tax?',
+        a: 'No — only a small number of states still charge one, and it depends on where the deceased person lived, not where you live. Close relatives are usually exempt or taxed at low rates in those states; more distant heirs can owe more.',
+      },
+      {
+        q: 'What happens if I inherit a 401(k) or IRA?',
+        a: 'Inherited traditional retirement accounts are taxed as ordinary income when withdrawn, and most non-spouse beneficiaries must empty the account within 10 years under current rules. Inherited Roth IRA withdrawals are typically tax-free, though the same 10-year rule can still apply.',
+      },
+    ],
+  },
 ]
 
