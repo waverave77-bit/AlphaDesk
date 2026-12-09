@@ -7892,5 +7892,57 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'gross-income-vs-agi-vs-taxable-income-whats-the-difference',
+    title: 'Gross Income vs. AGI vs. Taxable Income — What’s the Difference?',
+    metaTitle: 'Gross Income vs. AGI vs. Taxable Income Explained',
+    description:
+      'Your pay stub, your tax return, and FAFSA all throw around a different income number. Here’s what gross income, AGI, and taxable income actually mean.',
+    date: '2026-12-09',
+    category: 'Paychecks & Taxes',
+    intro:
+      'You file your first tax return and suddenly there are three different numbers that all seem to mean "how much I made" — gross income, adjusted gross income (AGI), and taxable income. They’re not the same number, they’re not interchangeable, and the gap between them is exactly where deductions do their work. Here’s how one paycheck turns into three different figures.',
+    sections: [
+      {
+        heading: 'Gross income: everything, before anything is subtracted',
+        body: 'Gross income is the total of basically all the money you made in a year, before taxes or anything else comes out. Wages from a W-2, self-employment or 1099 income, interest, dividends, and most other income you receive all count. It’s the biggest of the three numbers because nothing has been subtracted yet.\n\nThis is not the number on your tax return’s bottom line, and it’s not what your tax bracket is based on. It’s the starting point — the raw total before the tax code does anything to it. If you’ve ever compared your salary offer to your actual tax bill and felt confused about which number applies, gross income is the “offer letter” number.',
+      },
+      {
+        heading: 'Adjusted gross income (AGI): gross income minus specific adjustments',
+        body: 'AGI takes gross income and subtracts a specific, limited list of “adjustments” the tax code allows — things like student loan interest (up to a capped amount), traditional IRA contributions, HSA contributions, and educator expenses. These are sometimes called “above-the-line” deductions because you can claim them even if you don’t itemize.\n\nAGI matters more than most people realize because it’s the number used to determine eligibility for other things, not just your tax bill. The FAFSA uses a version of your (or your parents’) AGI as a starting point for financial aid calculations. Roth IRA contribution limits phase out based on a modified version of AGI. Eligibility for credits like the Saver’s Credit and certain education credits is also based on AGI. It’s the “gatekeeper” number the rest of the tax code checks against.',
+      },
+      {
+        heading: 'Taxable income: AGI minus the standard or itemized deduction',
+        body: 'Taxable income is what’s left after you subtract the standard deduction (or your itemized deductions, if those add up to more) from your AGI. This is the number your actual tax is calculated on — it’s what gets run through the tax brackets to determine what you owe.\n\nMost young filers with simple finances take the standard deduction automatically rather than itemizing, since itemizing only helps if specific expenses (like mortgage interest or large charitable gifts) add up to more than the standard deduction would give them anyway. For someone with a part-time job and no major deductible expenses, taxable income is usually just AGI minus the standard deduction — often shrinking a modest paycheck’s taxable amount by a meaningful chunk, and sometimes to zero.',
+      },
+      {
+        heading: 'Why the gap between the numbers matters',
+        body: 'The difference between gross income and taxable income is entirely made up of deductions — and every dollar of deduction is a dollar that doesn’t get taxed. That’s why “maxing out your standard deduction” isn’t really a decision you make (it’s automatic), but contributing to a traditional IRA or HSA is a decision, because it directly shrinks your AGI, which can shrink your taxable income and sometimes bump you into eligibility for a credit you’d otherwise miss.\n\nIt also explains why two people with the same salary can owe very different amounts of tax. Someone who contributes to a traditional 401(k) or HSA has a lower AGI than a coworker earning the identical salary who doesn’t — even though their gross income, and their paycheck before those contributions, looked the same on paper.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Gross income = everything you earned, before any subtractions.\n2. AGI = gross income minus specific adjustments (student loan interest, traditional IRA/HSA contributions, and similar).\n3. Taxable income = AGI minus the standard or itemized deduction — this is what your tax bracket actually applies to.\n4. If you’re filling out the FAFSA or checking Roth IRA eligibility, the number you need is AGI (or a modified version of it), not gross income.\n5. Contributions to a traditional IRA or HSA lower your AGI — that’s a real lever you control, unlike the standard deduction which applies automatically.\n6. Your tax software or a 1040 shows all three numbers on separate lines — line up what you expect to see so a typo or missed form doesn’t slip by.',
+      },
+    ],
+    relatedTerms: ['Roth IRA', '401(k)', 'Compound Interest', 'Inflation'],
+    faq: [
+      {
+        q: 'Is AGI the same as my salary?',
+        a: 'No. Your salary is part of your gross income, but AGI is gross income (which can include more than just salary) minus specific adjustments like traditional IRA or HSA contributions and student loan interest. AGI is almost always a smaller number than gross income.',
+      },
+      {
+        q: 'Which number do I use for FAFSA — gross income or AGI?',
+        a: 'FAFSA calculations start from AGI (pulled directly from your or your parents’ tax return), not gross income. That’s one of the reasons AGI matters even if you never think about your taxes otherwise.',
+      },
+      {
+        q: 'Does contributing to a 401(k) lower my AGI?',
+        a: 'A traditional 401(k) lowers your gross income itself, since contributions come out of your paycheck before it’s counted as wages on your W-2. A traditional IRA contribution, by contrast, is made after the fact and lowers your AGI directly. Either way, the effect on your tax bill is similar.',
+      },
+      {
+        q: 'What’s actually taxed — my gross income or my taxable income?',
+        a: 'Taxable income is the number run through the tax brackets to calculate what you owe. Gross income and AGI are both larger, earlier-stage numbers used to get there — gross income is the starting point, and AGI is a checkpoint used for other eligibility rules along the way.',
+      },
+    ],
+  },
 ]
 
