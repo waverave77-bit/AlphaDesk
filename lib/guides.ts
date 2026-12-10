@@ -7944,5 +7944,61 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'statute-of-limitations-on-debt-does-old-debt-disappear',
+    title: 'Does Old Debt Just Disappear? The Statute of Limitations, Explained',
+    metaTitle: 'Statute of Limitations on Debt — Does It Actually Disappear?',
+    description:
+      'Old debt doesn’t vanish, but after a few years it can become "time-barred." Here’s how the statute of limitations on debt works — and the payment that can restart it.',
+    date: '2026-12-10',
+    category: 'Credit',
+    intro:
+      'You get a call about a credit card you defaulted on in high school, or a collections letter for a bill you forgot existed years ago. Somewhere you heard that old debt "expires" — and that’s half true. The statute of limitations doesn’t erase what you owe, but it does change what a collector can legally do about it, and one wrong move can reset the clock to zero.',
+    sections: [
+      {
+        heading: 'What the statute of limitations actually does (and doesn’t do)',
+        body: 'The statute of limitations (SOL) on debt is a time limit on how long a creditor or debt collector has to sue you in court to collect. Once it expires, the debt is called "time-barred" — but the debt itself doesn’t disappear, and you still legally owe it. What changes is the collector’s legal leverage: if they sue you on a time-barred debt and you point out the SOL has passed, a judge is supposed to dismiss the case.\n\nThat matters because collectors can still call, send letters, and ask you to pay voluntarily even after the SOL expires. What they generally can’t do (and in some states aren’t even allowed to threaten) is win a lawsuit or garnish your wages over it. Don’t confuse "can’t successfully sue you" with "doesn’t exist anymore" — those are very different things.',
+      },
+      {
+        heading: 'How long is it? It depends on your state and the type of debt',
+        body: 'There is no single national statute of limitations — each state sets its own, and the length often depends on the type of debt. Written contracts (most credit cards and loans) typically fall somewhere in the range of 3 to 6 years in many states, though some states allow considerably longer, and oral agreements or open-ended accounts can be treated differently than a signed loan.\n\nThe clock usually starts from the date of default or your last payment, not the date you opened the account — so an account you stopped paying five years ago is further along toward its SOL than one you just missed a payment on last month. Because the specific number of years and start date vary by state and debt type, the only way to know your real timeline is to check your state’s rules for the specific kind of debt involved — don’t assume a number you heard about a friend’s situation applies to yours.',
+      },
+      {
+        heading: 'The trap: a single payment can restart the clock',
+        body: 'This is the part collectors count on. In many states, making even a small payment — or in some cases simply acknowledging in writing that you owe the debt — can legally restart the statute of limitations from zero. A $20 "good faith payment" on a debt that was one year from being time-barred can reset it back to the full 3-to-6-year window, with nothing left for the collector to prove except that you paid.\n\nThis is especially common with "zombie debt" — old, charged-off debt that gets sold to collection agencies for pennies on the dollar, years after the original creditor gave up on it. The agency that bought it often has every incentive to get you talking, get you to admit the debt is yours, or get any payment at all, because that single action can hand them years of fresh legal leverage. If you’re unsure whether a debt is time-barred, don’t pay anything or confirm it’s yours until you’ve checked.',
+      },
+      {
+        heading: 'Two separate clocks: the lawsuit deadline vs. your credit report',
+        body: 'The statute of limitations and how long a debt stays on your credit report are two completely unrelated rules, and mixing them up causes a lot of confusion. The Fair Credit Reporting Act generally lets most negative accounts — including charged-off debt and collections — stay on your credit report for about 7 years from the date of first delinquency, regardless of your state’s SOL.\n\nThat means a debt can be time-barred (uncollectible by lawsuit) while still showing up on your credit report, or it can fall off your credit report entirely while technically still within its state’s statute of limitations. One clock is about whether a collector can sue you; the other is about whether a lender sees the account when they pull your credit. Don’t assume one answer tells you the other.',
+      },
+      {
+        heading: 'Your rights when a collector calls on old debt',
+        body: 'The Fair Debt Collection Practices Act (FDCPA) gives you real tools here. A debt collector generally must send you a written validation notice (typically within 5 days of first contacting you) stating the amount owed and who the original creditor was. You then have the right to send a written debt validation request — if you do this within 30 days of that notice, the collector must pause collection efforts until they verify the debt is real, accurate, and actually yours.\n\nCollectors also can’t lie about how much you owe, threaten lawsuits they don’t intend (or aren’t legally able) to file, or pretend to be attorneys or government agencies they aren’t. Some states go further and require collectors to disclose, in writing, that a debt is too old to sue over. If something about a collections call feels off — pressure to pay "right now," refusal to send anything in writing, vague details about the original account — that’s reason enough to ask for written validation before saying or paying anything.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Don’t confirm, discuss, or pay anything on an old debt over the phone until you know whether it’s past your state’s statute of limitations.\n2. Request written debt validation before paying — it’s your legal right under the FDCPA, and it forces the collector to prove the debt is real and actually yours.\n3. Know that even a small "good faith" payment can restart the SOL clock in many states — treat any payment offer on old debt as a real decision, not a quick fix.\n4. Remember the SOL and the 7-year credit-report clock are separate rules — a debt can be time-barred and still visible on your credit report, or vice versa.\n5. If you get sued on a debt you believe is time-barred, show up to court (or respond in writing) and raise the SOL as a defense — ignoring a lawsuit summons can still result in a default judgment against you even on old debt.\n6. When in doubt about your state’s specific rules, check with your state attorney general’s consumer protection office or a nonprofit credit counselor before engaging with the collector directly.',
+      },
+    ],
+    relatedTerms: ['Credit Rating', 'Federal Reserve', 'Liquidity', 'Inflation'],
+    faq: [
+      {
+        q: 'Does debt really disappear after the statute of limitations runs out?',
+        a: 'No — the debt still legally exists and you still owe it. What changes is that a collector generally can’t win a lawsuit against you over it anymore. They can still ask you to pay voluntarily; they just lose their main legal enforcement tool.',
+      },
+      {
+        q: 'Can a debt collector still contact me about time-barred debt?',
+        a: 'Usually yes. Collectors can still call and send letters asking you to pay even after the statute of limitations expires. What they generally can’t do is successfully sue you for it, and in some states they must disclose that the debt is too old to sue over.',
+      },
+      {
+        q: 'What happens if I make a payment on an old debt?',
+        a: 'In many states, making a payment — or even acknowledging in writing that the debt is yours — can restart the statute of limitations clock from zero. This is exactly what debt buyers who purchase old "zombie debt" are often hoping for, so don’t pay or confirm anything until you’ve checked your state’s rules.',
+      },
+      {
+        q: 'Is the statute of limitations the same as the 7-year credit report rule?',
+        a: 'No, they’re unrelated. The statute of limitations controls how long a collector has to sue you; the roughly 7-year rule under the Fair Credit Reporting Act controls how long the account can appear on your credit report. A debt can hit one deadline without hitting the other.',
+      },
+    ],
+  },
 ]
 
