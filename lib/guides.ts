@@ -8000,5 +8000,61 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'what-is-a-money-order-when-should-you-use-one',
+    title: 'What Is a Money Order, and When Should You Actually Use One?',
+    metaTitle: 'What Is a Money Order? Cost, Safety, and How to Use One',
+    description:
+      'A money order is prepaid and guaranteed, unlike a personal check. Here’s what it costs, where to buy one, and the classic scam built around them.',
+    date: '2026-12-11',
+    category: 'Saving',
+    intro:
+      'A landlord who won’t take Zelle. A private seller who won’t accept a personal check from a stranger. A bill that needs to be paid but you don’t have a checking account yet. A money order solves all three — it’s one of the oldest payment tools still in regular use, and almost nobody explains how it actually works until you need one.',
+    sections: [
+      {
+        heading: 'What a money order actually is',
+        body: 'A money order is a prepaid, paper payment instrument — you hand over cash (or a debit card) up front, and the company that issues it guarantees the funds are good. That’s the entire difference between a money order and a personal check: a check is a promise that the money is in your account when someone cashes it, and that promise can bounce. A money order can’t bounce, because you already paid for it before it existed. The recipient is getting money that’s already been collected, not a request to collect money from you later.\n\nThis is also why a money order can’t be canceled the way you’d stop a check — once it’s issued, it behaves like cash with a paper trail attached, not like a conditional promise you can revoke.',
+      },
+      {
+        heading: 'Where to buy one, what it costs, and the limit',
+        body: 'You can buy a money order at the post office, Western Union, MoneyGram, Walmart, most grocery and convenience stores, and many banks and credit unions. You pay the face amount plus a small flat fee — typically somewhere in the $1–$5 range depending on where you buy it — and most issuers cap a single domestic money order at $1,000. Need to pay more than that? You buy a second one, or you use a different instrument entirely (more on that below).\n\nMost places only accept cash or a debit card to purchase a money order, not a credit card. That’s not arbitrary — card networks treat a money order purchase like buying cash, so issuers that do allow credit cards usually process it as a cash advance, which comes with its own upfront fee and starts accruing interest immediately, with no grace period. Paying with cash or debit avoids that entirely.',
+      },
+      {
+        heading: 'Money order vs. cashier’s check vs. Zelle — which one actually fits?',
+        body: 'A cashier’s check is the money order’s bigger, more expensive cousin: your bank draws it directly from its own funds (not your personal account balance) and guarantees it the same way, but with no $1,000 cap — which is why it’s the standard instrument for a security deposit on an apartment, a used car from a private seller, or closing costs on a home. It usually costs more, often $10–$15, and you need an actual bank account to get one.\n\nElectronic options like Zelle or an ACH transfer are faster and usually free, but they require both sides to have a bank account linked to the right app or network. A money order’s whole advantage is that it doesn’t require either person to have a bank account at all — you can buy one with cash and hand over a slip of paper. That’s exactly why it’s still the go-to option for paying rent to a landlord who won’t take electronic payment, or for anyone who is unbanked or underbanked.',
+      },
+      {
+        heading: 'The scam almost everyone has heard of — and it’s still working',
+        body: 'Here’s the setup: someone "accidentally" overpays you with a money order — for an item you’re selling online, a rental deposit, whatever — and asks you to deposit it and wire or Zelle back the difference. The money order looks completely real, and your bank may even make the funds available within a day or two. Weeks later, the bank discovers the money order was counterfeit or already canceled, reverses the deposit, and you’re on the hook for every dollar you already sent back — because the money you wired back was real, even though the money order never was.\n\nThe tell is almost always the overpayment itself: nobody legitimately pays more than they owe and asks for cash back. Banks are required to make deposited funds available quickly under federal rules, but "available" doesn’t mean "verified as genuine" — a fake money order can clear a provisional hold and still turn out to be worthless days later.',
+      },
+      {
+        heading: 'If it’s lost, stolen, or you need proof it was cashed',
+        body: 'Always keep your receipt — it has the money order’s serial number, which is the only way to track or replace it. If a USPS money order is lost or stolen before anyone cashes it, you can request a replacement using that serial number (for a small fee); the same general idea applies at Western Union, MoneyGram, and most other issuers, though the specific process and fee vary by company. If you need proof that a payment was actually received — say, a landlord claims your rent never arrived — you can also request a copy of the cashed money order showing who deposited it and when, again using the serial number from your receipt.\n\nWithout that receipt, you have no way to prove you ever bought the money order in the first place. Treat the receipt the way you’d treat a bank statement, not a gas station napkin.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Buy with cash or a debit card, not a credit card — most issuers process a credit card purchase as a cash advance with its own fee and immediate interest.\n2. Keep the receipt until you’re sure the payment was received and accepted — it’s your only way to track, replace, or prove the payment.\n3. Never send cash back on an overpaid money order, no matter how real it looks or how convincing the story is — that’s the single most common money order scam.\n4. Need to pay more than about $1,000 in one shot? A cashier’s check from your bank, not multiple money orders, is the standard tool.\n5. If you have a bank account and the recipient does too, a free ACH transfer or Zelle payment is usually faster and cheaper — reach for a money order mainly when one side can’t or won’t use electronic payment.',
+      },
+    ],
+    relatedTerms: ['Counterparty Risk', 'Liquidity', 'Federal Reserve'],
+    faq: [
+      {
+        q: 'Is a money order safer than a personal check?',
+        a: 'In one sense, yes — a money order can’t bounce, since it’s prepaid and the funds are guaranteed before it’s ever handed over. But it’s not risk-free: money orders can be counterfeited, and the classic overpayment scam relies on a fake one looking completely real at first glance.',
+      },
+      {
+        q: 'Can I buy a money order with a credit card?',
+        a: 'Some places allow it, but most process it as a cash advance rather than a normal purchase — meaning you pay an upfront cash advance fee and interest starts accruing immediately, with no grace period. Cash or a debit card avoids that cost entirely.',
+      },
+      {
+        q: 'What happens if a money order is lost or stolen?',
+        a: 'As long as you kept your receipt, you can use the serial number on it to request a replacement from the issuer (USPS, Western Union, MoneyGram, etc.) for a small fee. Without the receipt, there’s generally no way to prove you ever bought it.',
+      },
+      {
+        q: 'Is a money order the same thing as a cashier’s check?',
+        a: 'No. Both are prepaid and guaranteed, but a money order is capped around $1,000 and can be bought with cash at places like the post office or a grocery store. A cashier’s check has no such cap, costs more, and requires you to actually have a bank account.',
+      },
+    ],
+  },
 ]
 
