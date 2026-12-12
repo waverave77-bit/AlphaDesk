@@ -8056,5 +8056,61 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'what-is-a-401k-hardship-withdrawal-when-can-you-take-one',
+    title: 'What Is a 401(k) Hardship Withdrawal, and When Can You Actually Take One?',
+    metaTitle: '401(k) Hardship Withdrawal: Rules, Taxes & When You Qualify',
+    description:
+      'A hardship withdrawal lets you pull money from your 401(k) early for a real emergency — but it’s taxed, often penalized, and you never get the money back. Here’s how it works.',
+    date: '2026-12-12',
+    category: 'Investing',
+    intro:
+      'Rent is due, the car died, or a medical bill just showed up — and the biggest pile of money you own is sitting in a 401(k) you’re not supposed to touch until retirement. A hardship withdrawal is the legal way in, but it’s built to be a last resort, not a backup checking account. Here’s exactly what qualifies, what it actually costs you, and the cheaper options almost everyone skips first.',
+    sections: [
+      {
+        heading: 'What actually counts as a "hardship"',
+        body: 'You can’t take a hardship withdrawal just because money is tight. The IRS requires an "immediate and heavy financial need," and most 401(k) plans use a specific safe-harbor list of qualifying reasons: certain medical expenses for you, your spouse, or your dependents; costs directly related to buying your main home; tuition and related fees for the next 12 months of education for yourself or a dependent; payments needed to prevent eviction from or foreclosure on your main home; burial or funeral expenses; certain costs to repair damage to your main home; and expenses or losses from a federally declared disaster.\n\nA 401(k) plan isn’t required to offer hardship withdrawals at all — it’s optional for the employer to include. Check your plan’s summary plan description or ask HR before assuming the option exists.',
+      },
+      {
+        heading: 'The real cost: taxes, a possible penalty, and zero repayment',
+        body: 'A hardship withdrawal is not a loan. You never pay it back, which means you permanently lose both the money and every year of compounding it would have earned between now and retirement.\n\nIt’s also not free money right now, either. The amount you withdraw gets added to your taxable income for the year, taxed at your regular income tax rate. And if you’re under 59½ — true for almost everyone reading this — you’ll typically also owe a 10% early withdrawal penalty on top of that tax, unless a specific exception applies. On a $10,000 withdrawal, that can easily mean losing $2,000–$3,000 or more to taxes and the penalty before you ever see the rest.',
+      },
+      {
+        heading: 'Hardship withdrawal vs. 401(k) loan — the comparison nobody explains up front',
+        body: 'A 401(k) loan is almost always the better move if your plan offers one. You borrow from your own balance, pay it back with interest to yourself (not a bank), and owe no taxes or penalty as long as you repay on schedule — typically within 5 years, with payments usually deducted straight from your paycheck.\n\nA hardship withdrawal, by contrast, permanently shrinks your account, triggers taxes (and often the 10% penalty), and can’t be undone once it’s processed. The tradeoff: a loan still has to be repaid out of your regular income, and if you leave or lose your job with an outstanding balance, the remaining amount can become due in full or get treated as a taxable distribution. If your plan offers both, a loan is generally the cheaper emergency option — a hardship withdrawal is for the specific qualifying situations a loan can’t cover, or for people whose plan doesn’t offer loans at all.',
+      },
+      {
+        heading: 'The newer penalty-free options most people don’t know exist',
+        body: 'Recent federal retirement law (the SECURE 2.0 Act) added a few narrower, penalty-free ways to access retirement money early — if your specific plan has chosen to adopt them. One lets you withdraw a limited amount per year (commonly cited around $1,000) for a personal or family emergency expense without the 10% penalty, though you still owe income tax on it and generally can’t take another one until the first is repaid or enough time has passed. Another allows a penalty-free withdrawal, up to a set cap, for victims of domestic abuse. These are plan-by-plan options, not automatic rights — your employer has to have actually added them to your 401(k) for you to use them, so confirm with your plan administrator rather than assuming either applies.',
+      },
+      {
+        heading: 'Why "self-certification" made this easier to request',
+        body: 'Older rules often required you to submit paperwork proving your hardship before the plan would release the money. Under current rules, many plans can let you self-certify — meaning you state in writing that you have a qualifying hardship and the amount needed, and the plan can generally rely on that statement unless it already has information suggesting otherwise. That makes the process faster, but it doesn’t change the underlying rules: the hardship still has to be real and fall under a qualifying reason, and misusing self-certification can create problems for you later if it’s ever reviewed.',
+      },
+      {
+        heading: 'Your checklist before you touch it',
+        body: '1. Confirm your plan actually offers hardship withdrawals — it’s optional, not guaranteed.\n2. Check if your plan offers a 401(k) loan instead — for most emergencies, a loan costs you far less than a hardship withdrawal.\n3. Build or check your regular emergency fund first — a hardship withdrawal should be the backup to your backup, not the first call.\n4. If you do withdraw, set aside roughly a quarter of it (or more) for taxes and the possible 10% penalty so you’re not surprised come filing season.\n5. Ask your plan administrator exactly which hardship reasons and newer penalty-free options your specific plan has adopted — this varies by employer.',
+      },
+    ],
+    relatedTerms: ['401(k)', 'Roth IRA', 'Compound Interest', 'Liquidity'],
+    faq: [
+      {
+        q: 'Do I have to pay back a 401(k) hardship withdrawal?',
+        a: 'No — unlike a 401(k) loan, a hardship withdrawal is never repaid. That money, and every year of growth it would have earned, is permanently gone from your retirement account.',
+      },
+      {
+        q: 'Is a 401(k) hardship withdrawal taxed?',
+        a: 'Yes. The amount withdrawn is added to your taxable income for the year, and if you’re under 59½ you’ll typically also owe a 10% early withdrawal penalty unless a specific exception applies.',
+      },
+      {
+        q: 'Can I just ask for a hardship withdrawal for any emergency?',
+        a: 'No. Most plans only allow it for IRS safe-harbor reasons — things like certain medical bills, preventing eviction or foreclosure, funeral costs, home repairs after damage, or tuition for the next 12 months. Being generally short on cash doesn’t qualify.',
+      },
+      {
+        q: 'Is a 401(k) loan better than a hardship withdrawal?',
+        a: 'Usually, yes, if your plan offers one. A loan avoids taxes and the 10% penalty as long as you repay it on schedule, while a hardship withdrawal permanently reduces your balance and is taxed (often with a penalty) right away.',
+      },
+    ],
+  },
 ]
 
