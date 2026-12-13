@@ -8112,5 +8112,53 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'will-social-security-still-exist-when-you-retire',
+    title: 'Will Social Security Still Exist When You Retire?',
+    metaTitle: 'Will Social Security Run Out Before You Retire? The Real Numbers',
+    description:
+      'Headlines say Social Security is “running out.” Here’s what the Trustees’ report actually projects, what happens if Congress does nothing, and why your own savings still matter more.',
+    date: '2026-12-13',
+    category: 'Investing',
+    intro:
+      'Somewhere between a meme and a genuine worry, "Social Security won’t exist by the time I retire" has become one of the most Googled money fears for anyone under 30. The real story is less apocalyptic than the headlines and less reassuring than "don’t worry about it." Here’s what the program’s own numbers actually say, and what you can control regardless of how it plays out.',
+    sections: [
+      {
+        heading: 'It’s not a bank account with your name on it',
+        body: 'The biggest misunderstanding is thinking Social Security works like a 401(k), where your contributions sit in an account earning interest until you need them. It doesn’t. It’s a pay-as-you-go system: the 6.2% Social Security tax taken from your paycheck right now (matched by another 6.2% from your employer) is paid out almost immediately to today’s retirees and disabled beneficiaries. There’s no personal pot of money sitting under your name — just a promise, backed by law, that future workers will do the same for you.\n\nAny extra money collected beyond what’s paid out gets held in a trust fund invested in special Treasury bonds. That trust fund is the "reserve" you hear about running low — not your own savings, but the program’s overall cushion.',
+      },
+      {
+        heading: 'So will it actually run out before you retire?',
+        body: 'The Social Security Trustees publish an annual report projecting the program’s finances decades into the future, and recent reports have projected the combined trust fund reserves could be depleted sometime in the mid-2030s if Congress makes no changes at all. That sounds like a shutdown — it isn’t one.\n\nEven after the reserve is gone, the payroll taxes collected from everyone still working keep flowing in every single year. Depletion just means incoming tax revenue alone wouldn’t be enough to pay 100% of scheduled benefits — most projections put the shortfall at somewhere around a fifth to a quarter of scheduled benefits, meaning an automatic cut to roughly three-quarters to four-fifths of what retirees were promised, not a drop to zero. Congress has closed this exact gap before (most notably in 1983, raising taxes and the retirement age before the fund ran dry) and has over a decade of advance warning to act again.',
+      },
+      {
+        heading: 'Why the math looks different for your generation than it did for your grandparents',
+        body: 'The core strain isn’t political dysfunction — it’s demographics. In the 1960s there were roughly 4 to 5 working people paying in for every 1 person collecting benefits. Today that ratio has shrunk to around 3 workers per beneficiary, and it keeps falling as life expectancy rises and birth rates drop. Fewer workers supporting more retirees, for longer retirements, is the actual reason the system’s math gets tighter every decade — not mismanagement or a single villain to blame.\n\nThat’s also exactly why this issue keeps surfacing for younger generations: you’re the group with the most years left for lawmakers to adjust the rules before you ever collect a check — through some mix of higher payroll taxes, a later full retirement age, or a smaller cost-of-living adjustment. Nobody knows today which combination it’ll be.',
+      },
+      {
+        heading: 'The real move: build retirement savings an act of Congress can’t touch',
+        body: 'Worrying about a benefit cut that might happen decades from now isn’t a plan. Building your own retirement savings in the meantime is. A Roth IRA or 401(k) you fund starting in your teens or twenties has 40+ years to compound before you’d ever need it — using the stock market’s long-term historical average of roughly 10% per year, money doubles about every 7 years, meaning a dollar invested at 20 could double five or six times before a typical retirement age.\n\nThink of Social Security as a supplement you’re likely to still receive in some form, not your entire retirement plan — and treat your own Roth IRA, 401(k) match, or taxable brokerage account as the part of the plan that’s fully within your control no matter what Congress eventually decides.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Don’t treat "Social Security might not exist" as a reason to stop planning — treat it as a reason to start your own savings earlier.\n2. If your job offers a 401(k) match, contribute at least enough to get the full match — that’s immediate, guaranteed return no payroll tax debate can touch.\n3. Open a Roth IRA once you have any earned income, even a part-time job — decades of tax-free compounding is the most reliable hedge against an uncertain future benefit.\n4. Check your own earnings record and estimated future benefit for free at ssa.gov — it’s a real number, not a guess, and worth looking at once a year.\n5. Revisit this topic every few years as new Trustees’ reports come out — the projected numbers shift, and so might the fixes Congress eventually chooses.',
+      },
+    ],
+    relatedTerms: ['401(k)', 'Roth IRA', 'Compound Interest', 'Inflation'],
+    faq: [
+      {
+        q: 'Is Social Security actually going to disappear?',
+        a: 'Almost certainly not entirely. Even in the worst-case scenario where the trust fund reserve is depleted, incoming payroll taxes would still cover a large majority of scheduled benefits — commonly estimated around three-quarters to four-fifths — not zero. A full disappearance would require Congress to actively eliminate the program, which isn’t what current projections describe.',
+      },
+      {
+        q: 'When is Social Security projected to run out of money?',
+        a: 'The program’s Trustees have projected the combined trust fund reserves could be depleted sometime in the mid-2030s under current law if no changes are made — but "trust fund depleted" means a potential benefit cut, not the program ending, since payroll taxes keep coming in regardless.',
+      },
+      {
+        q: 'Should I plan for retirement without counting on Social Security at all?',
+        a: 'A reasonable middle ground is to assume you’ll receive something, but possibly less than currently scheduled, and build your own savings — a 401(k), Roth IRA, or brokerage account — to cover the gap either way. That way you’re financially fine whether Congress fixes the shortfall or not.',
+      },
+    ],
+  },
 ]
 
