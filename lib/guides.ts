@@ -8160,5 +8160,61 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'how-do-treasury-bills-work-are-they-better-than-a-high-yield-savings-account',
+    title: 'How Do Treasury Bills Work — and Are They Better Than a High-Yield Savings Account?',
+    metaTitle: 'Treasury Bills (T-Bills) Explained: How They Work & Are Taxed',
+    description:
+      'T-bills pay you back more than you paid in and skip state income tax entirely. Here’s how Treasury bills actually work and when they beat a high-yield savings account.',
+    date: '2026-12-14',
+    category: 'Saving',
+    intro:
+      'You’ve probably seen "T-bills" mentioned as the boring-but-safe place older investors park cash, right alongside your high-yield savings account. They’re not the same thing, and the differences — how the return is built in, the tax treatment, and how locked-up your money is — actually matter for deciding where your next few thousand dollars should sit.',
+    sections: [
+      {
+        heading: 'What a T-bill actually is: no coupon, just a discount',
+        body: 'A Treasury bill is short-term debt issued by the US government, with maturities ranging from a few weeks up to 52 weeks. Unlike a regular bond, a T-bill doesn’t pay you periodic interest along the way. Instead, you buy it for less than its face value, and the government pays you the full face value when it matures — the gap between what you paid and what you get back is your entire return.\n\nExample: you buy a 26-week T-bill with a $1,000 face value for $980. Six months later, it matures and you receive the full $1,000 — a $20 return, with no separate "interest payment" ever showing up along the way.',
+      },
+      {
+        heading: 'How to actually buy one',
+        body: 'The direct route is TreasuryDirect.gov, a free account run by the US Treasury itself. You can buy T-bills in increments as small as $100, with no purchase fees, through weekly auctions for most short maturities. Most regular brokerages (Fidelity, Schwab, and others) also let you buy T-bills at auction or on the secondary market, and many money market funds hold a basket of T-bills on your behalf automatically.\n\nOne detail that catches people off guard: if you buy directly through TreasuryDirect, you generally have to hold the bill for a minimum period (commonly cited around 45 days) before you’re allowed to transfer it out to a bank or broker to sell it early. Buying through a brokerage instead avoids that specific restriction, though selling early still depends on secondary-market demand.',
+      },
+      {
+        heading: 'The tax perk a savings account doesn’t have',
+        body: 'Interest from a high-yield savings account is taxed as ordinary income at both the federal level and, in most states, the state (and sometimes local) level too — every single dollar. Treasury bill interest is different: it’s exempt from state and local income tax, and only taxed at the federal level.\n\nFor someone living in a state with a meaningful income tax, that exemption can close a chunk of the gap between a T-bill’s stated rate and a HYSA’s stated rate once you compare them after-tax. You’ll still get a 1099-INT and owe federal tax on the interest — this isn’t a way to avoid taxes entirely, just one layer of them.',
+      },
+      {
+        heading: 'T-bills vs. a high-yield savings account: the real tradeoff',
+        body: 'A HYSA is fully liquid — withdraw any day, no penalty — and insured by the FDIC up to $250,000 per depositor, per bank. But the rate is variable: your bank can lower it at any time, often right after a Fed rate cut, with zero notice.\n\nA T-bill locks in whatever rate is set at the auction the moment you buy, backed by the full faith and credit of the US government rather than FDIC insurance (which matters most once a balance is well above the $250,000 cap). The tradeoff is that your money is tied up until maturity. You can sell a T-bill early on the secondary market, but if interest rates rose after you bought it, you may get back less than you paid — the one way a T-bill can actually lose you money.',
+      },
+      {
+        heading: 'Don’t mix up T-bills, T-notes, T-bonds, and I bonds',
+        body: 'They’re all US government debt, but they work differently. T-bills mature in a year or less and pay no coupon — just the discount-to-face-value structure above. Treasury notes mature in 2–10 years and pay a fixed coupon every six months. Treasury bonds mature in 20–30 years, also paying a semi-annual coupon, and are the most sensitive to interest-rate swings since your money is committed for decades. I bonds are a different animal entirely — their rate adjusts with inflation, they’re only sold directly through TreasuryDirect, purchases are capped at $10,000 per person per year, and you can’t cash one in during its first 12 months.\n\nAs a rule of thumb: a T-bill fits money you know you’ll need within the next year. An I bond fits money you can leave alone for several years and want protected against inflation.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Figure out when you’ll actually need the cash — a T-bill’s maturity can be picked to line up almost exactly with that date.\n2. Compare the T-bill rate at the next auction against your HYSA’s current APY before locking money up — sometimes the gap is small enough that the HYSA’s full liquidity wins anyway.\n3. If you live in a state with income tax, factor in the state-tax exemption on Treasury interest — it can tip a close decision toward the T-bill.\n4. Open a free TreasuryDirect account for direct purchases, or check whether your existing brokerage offers T-bills at auction with no added fee.\n5. Avoid putting all your short-term cash into one large T-bill — staggering several with different maturities ("bill laddering") keeps more of your money accessible sooner.\n6. Remember the interest is still federally taxable — set a little aside for the 1099-INT that shows up at tax time.',
+      },
+    ],
+    relatedTerms: ['Bond', 'Yield', 'Liquidity', 'Inflation', 'Credit Rating'],
+    faq: [
+      {
+        q: 'Are Treasury bills safe?',
+        a: 'Yes — T-bills are backed by the full faith and credit of the US government and are widely considered one of the safest investments available, with essentially no credit risk.',
+      },
+      {
+        q: 'Do you pay state taxes on T-bill interest?',
+        a: 'No. Treasury bill interest is exempt from state and local income tax. It’s still taxed at the federal level, like other interest income.',
+      },
+      {
+        q: 'Can you lose money on a Treasury bill?',
+        a: 'Not if you hold it to maturity — you always receive the full face value. You can only lose money by selling before maturity at a price lower than what you paid, which can happen if interest rates rose after your purchase.',
+      },
+      {
+        q: 'Is a T-bill better than a high-yield savings account?',
+        a: 'It depends on your timeline and the rate gap between the two. A T-bill locks in today’s rate and skips state tax, but ties up your money until maturity; a HYSA stays fully liquid but its rate can drop at any time. Plenty of people use both at once.',
+      },
+    ],
+  },
 ]
 
