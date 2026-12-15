@@ -8216,5 +8216,61 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'should-you-get-a-personal-loan-to-pay-off-credit-card-debt',
+    title: 'Should You Get a Personal Loan to Pay Off Credit Card Debt?',
+    metaTitle: 'Personal Loan to Pay Off Credit Card Debt: Does It Actually Help?',
+    description:
+      'Swapping credit card debt for a personal loan can cut your interest rate and give you a fixed payoff date — but only if you don’t run the cards back up. Here’s the real math.',
+    date: '2026-12-15',
+    category: 'Credit',
+    intro:
+      'Your credit card balance isn’t shrinking no matter how much you pay toward it, and someone — an ad, a friend, your bank’s app — just suggested a "debt consolidation" personal loan instead. It’s not a scam and it’s not magic. It’s a trade: you swap open-ended, revolving credit card debt for a fixed loan with a fixed rate and a fixed end date. Whether that trade actually helps depends on math you can check yourself before signing anything.',
+    sections: [
+      {
+        heading: 'What a personal loan actually is',
+        body: 'A personal loan is an installment loan — you borrow a lump sum once, then pay it back in equal monthly payments over a set term, usually somewhere between two and seven years, at a fixed interest rate that doesn’t change for the life of the loan. That’s the opposite structure of a credit card, which is revolving credit: there’s no fixed end date, the balance can go up or down every month, and the rate can float.\n\nMost personal loans are unsecured, meaning you don’t put up your car, your home, or anything else as collateral — the lender is relying on your income and credit history alone. Banks, credit unions, and online lenders all offer them, and approval and pricing come down to the same things that drive your credit score: payment history, credit utilization, length of credit history, and your income relative to existing debt.',
+      },
+      {
+        heading: 'The math that makes it worth considering',
+        body: 'The entire case for a personal loan rests on one comparison: its fixed APR versus your credit card’s APR. Personal loan rates vary widely by credit profile — roughly high single digits for excellent credit, climbing well into the 20s or even 30s for weaker credit — while most credit cards now charge interest somewhere in the low-to-mid 20s regardless of how long you’ve had the card. If your credit is strong enough to qualify for a personal loan rate meaningfully below your card’s rate, every dollar of that gap is money that stops going to interest and starts going to the actual balance.\n\nHere’s a concrete example: $8,000 in credit card debt moved into a 3-year personal loan at 13% APR comes with a fixed payment of about $270 a month, totaling roughly $1,700 in interest over the full term — and then the debt is gone, by design, because the loan is structured to fully amortize to zero. That fixed end date is doing real work: a credit card balance carried at minimum payments has no built-in finish line at all, so interest can keep compounding on whatever’s left for years longer than most people expect.',
+      },
+      {
+        heading: 'The catch: fees, a credit pull, and the "zombie debt" trap',
+        body: 'Personal loans often come with an origination fee — commonly somewhere in the 1%–8% range of the loan amount — that gets subtracted from what you actually receive, so a $8,000 loan might only hand you $7,600–$7,900 in hand while you still owe the full $8,000. Factor that fee into your rate comparison, not just the headline APR. Applying also triggers a hard inquiry on your credit report, which can ding your score a few points temporarily.\n\nThe bigger risk isn’t in the numbers — it’s in behavior. The loan pays off your credit cards, which brings their balances to $0. If you then use those newly empty cards again, you end up with the full personal loan payment AND fresh credit card debt stacked on top of it — effectively doubling what you owe. This is the single most common way "debt consolidation" backfires, and it has nothing to do with the loan itself being a bad product.',
+      },
+      {
+        heading: 'When a personal loan isn’t the right move',
+        body: 'If your credit is shaky enough that the personal loan rate you’re offered is close to or higher than your card’s rate, the loan isn’t helping — it’s just moving the debt somewhere else at the same cost, plus an origination fee you didn’t have before. In that situation, a 0% intro APR balance transfer card (if you can qualify for one) or simply attacking the card directly with the debt avalanche method can be the better route.\n\nIt’s also usually not worth it for small balances. A few hundred dollars of credit card debt you can realistically pay off in a couple of months doesn’t need a multi-year installment loan with an origination fee attached — the fee alone can cost more than the interest you’d actually save in that short a window.',
+      },
+      {
+        heading: 'How it affects your credit score',
+        body: 'Beyond the short-term dip from the hard inquiry, a personal loan can help your score in two ways. First, paying off revolving credit card balances drops your credit utilization ratio — the percentage of your available credit limits you’re actually using — which is one of the heavier-weighted factors in your score. Dropping utilization from, say, 80% to near 0% can move your score noticeably within a billing cycle or two.\n\nSecond, adding an installment loan alongside revolving credit cards diversifies your credit mix, a smaller factor scoring models consider. Neither effect means much, though, if the card balances creep back up afterward — the score gain from lower utilization only holds if the utilization actually stays low.',
+      },
+      {
+        heading: 'Your checklist before taking out a consolidation loan',
+        body: '1. Check your actual credit card APRs and compare them directly against the personal loan rate you’re quoted — not a rate you saw in an ad.\n2. Ask about the origination fee and subtract it from the amount you’ll actually receive before deciding it’s worth it.\n3. Run the fixed monthly payment and total interest for a couple of different term lengths — a shorter term costs less interest overall but has a higher monthly payment.\n4. Before you sign, decide what happens to the credit cards once they’re paid off — freezing them, cutting them up, or just leaving them unused in a drawer all work better than treating them as spending money again.\n5. If your credit isn’t strong enough to get a meaningfully lower rate than your cards, look at a 0% balance transfer offer or a straight payoff plan instead.\n6. Only consolidate debt you can’t already pay off quickly — small balances rarely justify the fee and the new account.',
+      },
+    ],
+    relatedTerms: ['Credit Rating', 'Federal Reserve', 'Liquidity', 'Inflation', 'Leverage'],
+    faq: [
+      {
+        q: 'Does a personal loan hurt your credit score?',
+        a: 'There’s a small, temporary dip from the hard inquiry when you apply, but paying off credit card balances with it usually drops your credit utilization ratio, which often outweighs the inquiry and can raise your score within a billing cycle or two.',
+      },
+      {
+        q: 'Is a personal loan better than a balance transfer card for paying off debt?',
+        a: 'It depends on what you qualify for. A 0% intro APR balance transfer card can beat a personal loan if you can pay off the balance before the intro period ends and you qualify for a decent transfer limit — but it reverts to a regular APR afterward, while a personal loan’s fixed rate and fixed payoff date don’t change.',
+      },
+      {
+        q: 'What credit score do you need for a personal loan?',
+        a: 'There’s no single universal cutoff — lenders vary — but the best rates generally go to borrowers with good-to-excellent credit. Weaker credit can still qualify, just at a higher APR that may not beat your existing credit card rate at all.',
+      },
+      {
+        q: 'What’s the biggest mistake people make with debt consolidation loans?',
+        a: 'Running the credit cards back up after the loan pays them off. That turns one debt into two — the new loan payment plus fresh card balances — and leaves you worse off than before you consolidated.',
+      },
+    ],
+  },
 ]
 
