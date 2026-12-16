@@ -8272,5 +8272,53 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'can-you-still-contribute-to-a-roth-ira-for-last-year-whats-the-deadline',
+    title: 'Can You Still Contribute to a Roth IRA for Last Year?',
+    metaTitle: 'Roth IRA Prior-Year Contribution Deadline, Explained',
+    description:
+      'Yes — the IRS lets you fund a Roth IRA for the previous tax year all the way up to the tax filing deadline. Here’s how that window actually works, and how not to mess it up.',
+    date: '2026-12-16',
+    category: 'Investing',
+    intro:
+      'Most money deadlines are tied to December 31st. The Roth IRA isn’t one of them. If it’s January through mid-April, you can still be making a contribution for the year that just ended — a rule most people never learn about, which means most people quietly leave tax-free room on the table every single year.',
+    sections: [
+      {
+        heading: 'The actual rule: your deadline isn’t December 31st',
+        body: 'Contributions to a Roth IRA for a given tax year can be made any time between January 1 of that year and the tax-filing deadline of the following year — typically April 15, the same date your tax return is due. Filing for an extension to submit your paperwork later does not extend this — the contribution deadline is tied to the original filing due date, not whenever you actually file.\n\nThat means for a few months every year, two contribution windows overlap. Right now, in the stretch between January 1 and tax day, you can still be topping off last year’s Roth IRA while also starting fresh contributions for the current year — two separate buckets, two separate limits, both open at the same time.',
+      },
+      {
+        heading: 'Why this is worth knowing',
+        body: 'The 2026 Roth IRA contribution limit is $7,500 ($8,600 if you’re 50 or older), and that cap applies per tax year, not per calendar year you happen to send money in. Say you meant to max out last year’s Roth but only got $3,000 in before December 31st. You’re not out the remaining room — you have until the following tax deadline to send in the rest and have it count for that earlier year.\n\nThis also matters if you only just found out a Roth IRA exists. Discover it in February and realize you had earned income last year? You can still fund last year’s Roth retroactively, which means an extra year of tax-free compounding you’d otherwise have missed entirely.',
+      },
+      {
+        heading: 'How to actually tell your brokerage which year it’s for',
+        body: 'This is the part people get wrong. When you make a contribution between January 1 and the tax deadline, your brokerage doesn’t automatically know whether it’s for last year or this year — most platforms default to the current calendar year unless you tell them otherwise. Fidelity, Schwab, and Vanguard all have a dropdown or selection step during the contribution flow that asks "which tax year is this for." Always check it manually during that overlap window. Contributing $3,000 intending it for last year, but letting the default setting file it under this year instead, can quietly blow your plan to max out the earlier year.',
+      },
+      {
+        heading: 'What happens if you contribute too much',
+        body: 'Go over the limit for a given year — whether by mixing up the year or just miscounting — and the IRS charges a 6% excise tax on the excess amount for every year it stays in the account uncorrected. The fix is straightforward if you catch it in time: withdraw the excess contribution plus any earnings it generated before your tax-filing deadline (including extensions, for the correction itself), and the 6% penalty never applies. Catch it after that window closes, and you’ll owe the excise tax for each year the excess remains until it’s withdrawn.',
+      },
+      {
+        heading: 'Your checklist for the contribution window',
+        body: '1. Know your actual tax-filing deadline for the year — usually April 15, confirm the exact date each year since it shifts for weekends and holidays.\n2. When contributing between January 1 and that deadline, manually select which tax year the deposit is for — don’t trust the default.\n3. Keep a simple note of how much you’ve put toward each tax year so you don’t accidentally exceed either limit.\n4. If you’re funding both last year and this year in the same month, make two separate contributions rather than one lump sum, so the brokerage can’t misfile the split.\n5. If you ever go over a year’s limit, withdraw the excess plus earnings before your filing deadline to avoid the 6% excise tax entirely.',
+      },
+    ],
+    relatedTerms: ['Roth IRA', 'Compound Interest', 'Index Investing', 'Dollar-Cost Averaging', '401(k)'],
+    faq: [
+      {
+        q: 'What is the deadline to contribute to a Roth IRA for last year?',
+        a: 'Your tax-filing deadline for that year — typically April 15 of the following year. Filing an extension on your tax return does not push this contribution deadline back.',
+      },
+      {
+        q: 'Can you contribute to a Roth IRA for two different years at once?',
+        a: 'Yes. Between January 1 and the tax deadline, last year’s contribution window and this year’s are both open. You can fund either one, or both, as long as you tell your brokerage which year each deposit is for.',
+      },
+      {
+        q: 'What happens if I accidentally contribute to the wrong tax year?',
+        a: 'If you catch it before your filing deadline, you can usually ask your brokerage to recharacterize or correct which year the contribution applies to. If it causes you to exceed a year’s limit and isn’t fixed in time, the excess is subject to a 6% excise tax for every year it remains in the account.',
+      },
+    ],
+  },
 ]
 
