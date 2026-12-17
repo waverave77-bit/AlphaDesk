@@ -8320,5 +8320,61 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'can-you-lose-all-your-money-in-the-stock-market',
+    title: 'Can You Lose All Your Money in the Stock Market?',
+    metaTitle: 'Can You Lose All Your Money in the Stock Market? The Real Answer',
+    description:
+      'A single stock can go to zero — it happens. A broad index fund never has, even in the worst crashes in history. Here’s the real difference and how to actually protect yourself.',
+    date: '2026-12-17',
+    category: 'Investing',
+    intro:
+      'This fear keeps more people out of investing than almost anything else — and the honest answer is "it depends what you own." Buy one company’s stock and yes, it can genuinely go to zero. Buy a broad index fund and the math works completely differently. Here’s why those two situations aren’t remotely the same risk.',
+    sections: [
+      {
+        heading: 'Yes — a single stock really can go to zero',
+        body: 'When a company goes bankrupt and has nothing left to pay shareholders after creditors are dealt with, its stock can become worthless. This isn’t rare or theoretical — Enron, Lehman Brothers, WorldCom, and Washington Mutual are all real companies whose stock went to $0, wiping out everyone still holding shares. Blockbuster and Toys "R" Us followed the same path more recently.\n\nThe mechanics matter here: as a shareholder, you own equity, which is legally last in line behind bondholders and other creditors when a company liquidates. If there’s nothing left after creditors are paid, equity holders get nothing. This is exactly why putting a large chunk of your money into one or two individual stocks — no matter how "safe" the company seems — carries a risk that a diversified fund doesn’t.',
+      },
+      {
+        heading: 'No — a broad index fund has never gone to zero',
+        body: 'An S&P 500 index fund doesn’t own one company — it owns a slice of 500 of the largest US companies at once, spread across nearly every industry. For a fund like that to hit zero, essentially all 500 of those companies would have to fail at the same time, which has never happened, including during the worst crashes on record.\n\nDuring the Great Depression, the stock market fell roughly 90% from its 1929 peak and took around 25 years to fully recover that peak in nominal terms — brutal, but not zero. In the 2008 financial crisis, the S&P 500 lost more than half its value peak-to-trough and took about four years to recover. In March 2020, it fell more than 30% in about a month — then fully recovered within roughly six months. Every one of those crashes was a steep, painful drawdown. None of them was a wipeout, because the underlying index still held hundreds of real, profitable businesses the whole way through.',
+      },
+      {
+        heading: 'The risk that’s actually real: bad timing, not total loss',
+        body: 'The genuine danger with a diversified fund isn’t losing everything — it’s needing the money during a crash. If you’re forced to sell while the market is down 30-40%, you lock in that loss permanently, even though the market would have recovered if you’d waited. This is sometimes called sequence-of-returns risk, and it’s the real reason time horizon matters so much in investing.\n\nMoney you’ll need within the next few years — rent, an emergency fund, tuition due next semester — shouldn’t be in the stock market at all, diversified or not. Money you won’t touch for a decade or more has historically had time to ride out even the worst crashes on record.',
+      },
+      {
+        heading: 'The one way to actually lose more than you put in',
+        body: 'Buying a stock or a fund outright, you can’t lose more than you invested — the stock can fall to $0, but it can’t go negative. The exception is margin: borrowing money from your broker to buy more stock than you could otherwise afford. If the position drops, you still owe the borrowed amount back, which means a bad enough margin trade can cost you more than your original investment. This is a core reason beginners are steered toward owning stocks and funds outright rather than trading on margin.',
+      },
+      {
+        heading: 'How to actually protect yourself',
+        body: 'Diversification is the whole answer. Spreading money across many companies and sectors — which a single low-cost index fund already does for you — means no single company’s bankruptcy can meaningfully dent your balance. Layer on dollar-cost averaging (investing a fixed amount on a regular schedule) and you also avoid the risk of dumping everything in right before a downturn. Neither trick eliminates volatility — a diversified portfolio still drops in a bear market — but both make a true wipeout essentially impossible.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Keep any money you need within the next few years out of the stock market entirely — crashes and your bills don’t negotiate timing with each other.\n2. Favor broad index funds and ETFs over concentrated bets on one or two individual stocks for the bulk of your long-term money.\n3. If you do buy individual stocks, treat it as a small slice of your portfolio you could fully afford to lose — not your whole strategy.\n4. Never trade on margin as a beginner — it’s the one common way to lose more money than you actually put in.\n5. When the market drops, remind yourself what history shows: diversified crashes have always been temporary so far, even the worst ones.',
+      },
+    ],
+    relatedTerms: ['Diversification', 'Index', 'ETF', 'Bear Market', 'Margin', 'Dollar-Cost Averaging'],
+    faq: [
+      {
+        q: 'Has the S&P 500 ever gone to zero?',
+        a: 'No. Even in its worst crashes — the Great Depression, 2008, and March 2020 — the index lost a large chunk of its value but never came close to zero, because it’s spread across hundreds of companies that didn’t all fail at once.',
+      },
+      {
+        q: 'Can a single stock really go to $0?',
+        a: 'Yes. If a company goes bankrupt and has nothing left after paying creditors, shareholders can be wiped out completely. Enron and Lehman Brothers are well-known real examples.',
+      },
+      {
+        q: 'Can you lose more money than you invest in the stock market?',
+        a: 'Not if you buy stocks or funds outright — the most you can lose is what you put in. You can lose more than your investment only if you borrow money to invest using margin.',
+      },
+      {
+        q: 'Is it safer to buy an index fund than individual stocks?',
+        a: 'Generally, yes, for the bulk of your money. An index fund spreads risk across many companies, so one business failing barely moves your balance — a risk that concentrated bets on one or two individual stocks don’t protect you from.',
+      },
+    ],
+  },
 ]
 
