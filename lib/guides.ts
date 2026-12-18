@@ -8376,5 +8376,57 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'do-you-inherit-your-parents-debt-when-they-die',
+    title: 'Do You Inherit Your Parents’ Debt When They Die?',
+    metaTitle: 'Do You Inherit Your Parents’ Debt? What You’re Actually Liable For',
+    description:
+      'A collector calling about a deceased parent’s credit card doesn’t mean it’s now your bill. Here’s when you’re actually on the hook for a parent’s debt — and when you’re not.',
+    date: '2026-12-18',
+    category: 'Credit',
+    intro:
+      'A parent passes away, and a few weeks later a collection agency calls asking about a credit card balance — and somehow makes it sound like it’s now your problem. For almost all debt, it isn’t. Debt doesn’t pass from parent to child the way money or a house does. But a few specific situations really can leave you personally on the hook, and knowing which one you’re in matters before you agree to anything on the phone.',
+    sections: [
+      {
+        heading: 'The default rule: debt belongs to the estate, not the kids',
+        body: 'When someone dies, their debts don’t vanish — and they don’t transfer to their children by default either. They become a claim against the estate. The executor (or a court-appointed administrator) uses whatever the deceased owned — bank accounts, investments, a house, a car — to pay valid debts first, in an order set by state law, before distributing anything that’s left to heirs.\n\nIf the estate runs out of money before every debt is paid, in most states that’s the creditor’s problem, not yours. Unsecured debt — credit cards, personal loans, most medical bills — generally dies along with the estate when there isn’t enough left to cover it. You don’t inherit the shortfall just because you’re the child, even if you’re the one who inherits whatever’s left over.',
+      },
+      {
+        heading: 'When you really ARE on the hook: cosigning and joint accounts',
+        body: 'Two situations make you personally liable for a parent’s debt no matter what the estate can cover, and both require that you actively signed onto the debt while they were alive. If you cosigned a loan — a private student loan, an auto loan, anything where your signature is on the original paperwork — you stay fully responsible for the balance after they die, exactly as if you’d borrowed it yourself. The same goes for a joint credit card account, where two people equally owned the debt from day one.\n\nThe detail that trips people up: being an authorized user on a parent’s credit card is not the same as being a joint account holder. An authorized user can spend on the card but was never legally responsible for paying the balance — that liability sits with the primary account holder alone, and it doesn’t transfer to the authorized user after death. If you’re not sure which one you are, check the card agreement or call the issuer directly, since the two get confused constantly and the financial consequences are completely different.',
+      },
+      {
+        heading: 'Federal student loans are discharged at death — including Parent PLUS loans',
+        body: 'This is one of the cleanest rules in the whole system: federal student loans are fully discharged when the borrower dies. If a parent had federal student loans in their own name, those loans end with them — nobody, including you, owes the remaining balance.\n\nIt works the other direction too: if a parent took out a federal Parent PLUS loan to help pay for your college, the loan is discharged if either the parent-borrower or the student the loan was for dies. A death certificate submitted to the loan servicer is generally what triggers the discharge. Private student loans are a different story — discharge at death isn’t guaranteed and depends on the individual lender’s policy, so check the actual loan terms rather than assuming the federal rule carries over.',
+      },
+      {
+        heading: 'Medical debt, "filial responsibility" laws, and the scare-tactic phone call',
+        body: 'Medical debt from a parent’s final illness generally works like any other unsecured debt — paid from the estate, and if the estate can’t cover it, it typically doesn’t pass to the children. The one real wrinkle: roughly half of US states still have old "filial responsibility" laws on the books that technically allow a nursing home or care facility to pursue adult children for a parent’s unpaid long-term care costs. These laws are rarely enforced and vary enormously by state, but they aren’t purely theoretical — a small number of real cases have relied on them, mostly involving nursing home debt. If you’re dealing with a parent’s unpaid long-term care bill, it’s worth checking whether your state has one of these laws rather than assuming it definitely doesn’t apply to you.\n\nSeparately, know that debt collectors are legally allowed to contact a deceased person’s relatives — but only to locate the executor or get information needed to settle the estate, not to collect payment from a relative who isn’t legally responsible for the debt. A collector implying otherwise, or pressuring you to "take care of" a parent’s credit card balance yourself, is leaning on confusion rather than the actual law. You’re allowed to simply say you’re not the estate’s representative and ask them to contact whoever is.',
+      },
+      {
+        heading: 'Your checklist if a parent dies with debt',
+        body: '1. Don’t pay anything out of your own pocket on a deceased parent’s unsecured debt unless you cosigned it or it was a joint account in your name too.\n2. Confirm whether you were an authorized user (not liable) or a joint account holder (liable) on any shared credit card before assuming either way.\n3. Submit a death certificate to the servicer of any federal student loans — including Parent PLUS loans — to trigger the automatic discharge.\n4. Check your state’s rules on filial responsibility if unpaid nursing home or long-term care costs are involved.\n5. Let the estate’s executor and the probate process handle creditor claims — that’s exactly what it exists to do.\n6. If a collector calls you directly, ask for written validation of the debt and confirm you’re not personally liable before discussing anything further.',
+      },
+    ],
+    relatedTerms: ['Credit Rating', 'Liquidity', 'Counterparty Risk', 'Inflation'],
+    faq: [
+      {
+        q: 'Do I have to pay my parents’ credit card debt when they die?',
+        a: 'Generally no. Credit card debt is paid out of the deceased’s estate, not by their children personally — unless you were a joint account holder (not just an authorized user) or you cosigned the debt.',
+      },
+      {
+        q: 'What happens to a parent’s federal student loans when they die?',
+        a: 'They’re discharged completely. This also applies to a Parent PLUS loan if either the parent-borrower or the student dies — the servicer typically just needs a death certificate to process it.',
+      },
+      {
+        q: 'Can a debt collector legally make me pay my deceased parent’s debt?',
+        a: 'Only if you’re actually liable — a cosigner or joint account holder. Collectors can contact relatives to locate the estate’s executor, but that’s different from you personally owing the money.',
+      },
+      {
+        q: 'What if my parent’s estate doesn’t have enough money to pay all their debts?',
+        a: 'In most states, unpaid debt beyond what the estate can cover simply goes unpaid — creditors generally can’t pursue heirs personally for the difference, with the narrow exceptions of cosigned or jointly held debt.',
+      },
+    ],
+  },
 ]
 
