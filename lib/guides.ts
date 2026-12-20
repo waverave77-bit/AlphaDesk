@@ -8428,5 +8428,61 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'what-is-the-earned-income-tax-credit-do-you-qualify',
+    title: 'What Is the Earned Income Tax Credit — and Do You Qualify?',
+    metaTitle: 'Earned Income Tax Credit (EITC) Explained: Who Qualifies',
+    description:
+      'The EITC can hand low-to-moderate earners thousands back at tax time — even with no kids. Here’s who qualifies and why so many young workers skip it.',
+    date: '2026-12-20',
+    category: 'Paychecks & Taxes',
+    intro:
+      'The Earned Income Tax Credit is one of the biggest tax breaks in the entire federal code, and also one of the most skipped — the IRS estimates a large share of eligible people never claim it, often because they assume a credit this size must be for someone else. If you worked a real job this year and didn’t earn a ton of money, there’s a real chance it’s for you, kids or no kids.',
+    sections: [
+      {
+        heading: 'What makes the EITC different from a normal credit',
+        body: 'Most tax credits are nonrefundable — they can knock your tax bill down to $0, but not below it. The EITC is refundable, which means if the credit is worth more than you owe, the IRS sends you the difference as cash. That’s what makes it unusual: it’s one of the few parts of the tax code that can turn a $0 tax bill into an actual deposit in your bank account.\n\nThe credit is built entirely around earned income — wages from a W-2 job, net earnings from self-employment or gig work, or union strike benefits. Income that isn’t "earned," like interest, dividends, unemployment benefits, or money a relative gave you, doesn’t count toward qualifying you, and too much investment income in a year can disqualify you from the credit entirely regardless of how little you earned from work.',
+      },
+      {
+        heading: 'How much it’s actually worth',
+        body: 'The EITC is shaped like a hill, not a flat number: it phases in as your earnings rise from $0, peaks at a maximum credit amount, holds flat for a stretch, then phases out as you earn more — until it disappears entirely past an income ceiling. Both the maximum credit and the income ceiling depend heavily on how many qualifying children you claim, and both are adjusted for inflation every year.\n\nAs a rough sense of scale: in recent years the maximum credit for a worker with no qualifying children has been in the few-hundred-dollar range, while workers with one child have seen maximums in the low thousands, and workers with two or three-plus children have seen maximums reach well into the thousands — several times larger than the childless amount. The income ceiling that cuts off eligibility scales up the same way, roughly doubling or more between the childless tier and the three-plus-children tier. Because every one of these numbers moves annually, look up the current year’s EITC tables on IRS.gov or run the IRS’s free EITC Assistant tool rather than trusting any specific figure you read somewhere — including this one.',
+      },
+      {
+        heading: 'The eligibility rules that trip people up',
+        body: 'Beyond having earned income under the ceiling for your situation, a few rules catch people off guard. You, your spouse if filing jointly, and any qualifying child all need valid Social Security numbers. You generally can’t file as "married filing separately" and still claim the EITC — joint filing (or single/head of household) is required in almost all cases. And if you’re claiming the credit with no qualifying children, there’s typically a minimum and maximum age window you need to fall inside — this age rule has changed more than once in recent years, so check the current rule rather than assuming an old version still applies.\n\nA "qualifying child" for EITC purposes has its own age, relationship, and residency tests — generally living with you for more than half the year and meeting an age cutoff (or being permanently disabled at any age). You don’t need to be the child’s parent; a sibling, grandchild, or foster child you’re raising can qualify you too, as long as nobody else is also claiming that same child.',
+      },
+      {
+        heading: 'Why young workers skip it — and why gig workers still qualify',
+        body: 'The single biggest reason young people miss the EITC: if someone else claims you as a dependent on their tax return, you cannot claim the EITC for yourself that year — no exceptions for how much you personally earned. Many full-time students living at home are claimed as dependents by a parent, which shuts the childless EITC door even if their part-time job income would otherwise qualify.\n\nThe second biggest reason: people assume a refundable credit this size must require filing some complicated form, so they skip filing altogether when their income is below the standard filing threshold. That’s a mistake — since the EITC is refundable, you only get it by filing a tax return, even if you technically weren’t required to file one. Gig and freelance workers get the credit too: net self-employment earnings (after business expenses) count as earned income exactly like W-2 wages, which is good news for anyone driving, delivering, or freelancing their way through school.',
+      },
+      {
+        heading: 'How to actually claim it',
+        body: 'File a federal tax return — Form 1040 — and let the EITC worksheet in the instructions (or your tax software) calculate the amount based on your earned income, filing status, and number of qualifying children. If you’re claiming the credit with a qualifying child, you’ll also attach Schedule EIC to report that child’s information. IRS Free File lets anyone under a fairly generous income ceiling file federal taxes for free using guided software, and VITA (Volunteer Income Tax Assistance) sites offer free in-person help for low-to-moderate earners, including EITC-specific guidance, at no cost.\n\nOne caution: falsely claiming a child you don’t actually qualify to claim is tax fraud, and the IRS can ban you from claiming the EITC for multiple future years if it catches an improper claim — don’t guess on the qualifying-child rules, and don’t let anyone talk you into claiming a child who doesn’t meet the residency and relationship tests just to inflate a refund.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Confirm nobody else is claiming you as a dependent on their return — this alone disqualifies the childless EITC regardless of your income.\n2. Add up your actual earned income — W-2 wages plus net self-employment or gig earnings — and check it against the current year’s EITC income limits for your situation.\n3. File a tax return even if your income is below the filing requirement — the EITC is refundable, but only if you file.\n4. If you have a qualifying child, confirm they meet the age, relationship, and residency tests before attaching Schedule EIC.\n5. Use the IRS’s free EITC Assistant tool to check eligibility and estimate your credit instead of guessing from last year’s numbers.\n6. File for free through IRS Free File or a local VITA site if your income qualifies — there’s no reason to pay someone to claim a credit this well-documented.',
+      },
+    ],
+    relatedTerms: ['Roth IRA', 'Compound Interest', '401(k)', 'Inflation'],
+    faq: [
+      {
+        q: 'Can you get the Earned Income Tax Credit with no kids?',
+        a: 'Yes — there’s a smaller childless version of the EITC for workers within a certain age window and income limit. It’s worth far less than the credit for workers with children, but it’s real money for a low-earning worker with no dependents.',
+      },
+      {
+        q: 'Do I need to file taxes to get the EITC if I didn’t earn much?',
+        a: 'Yes. The EITC is refundable, meaning the IRS only pays it out if you file a return — even if your income is below the amount that would normally require you to file.',
+      },
+      {
+        q: 'Can a college student claim the EITC?',
+        a: 'Only if nobody else claims them as a dependent. A student claimed as a dependent on a parent’s return cannot claim the EITC themselves that year, regardless of how much they personally earned from a job.',
+      },
+      {
+        q: 'Does gig work or freelance income count for the EITC?',
+        a: 'Yes. Net self-employment earnings — gig driving, delivery, freelancing, after business expenses — count as earned income for EITC purposes just like W-2 wages do.',
+      },
+    ],
+  },
 ]
 
