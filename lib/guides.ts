@@ -8484,5 +8484,61 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'can-you-short-a-stock-how-shorting-works',
+    title: 'Can You Short a Stock? How Betting Against a Stock Actually Works',
+    metaTitle: 'How Short Selling Works — and Why It’s Riskier Than Buying',
+    description:
+      'Shorting lets you profit when a stock drops — but unlike buying, your losses have no ceiling. Here’s exactly how it works, what it costs, and why a short squeeze happens.',
+    date: '2026-12-21',
+    category: 'Investing',
+    intro:
+      'Buying a stock is simple: you hope it goes up. Shorting flips that completely — you borrow shares, sell them immediately, and hope to buy them back cheaper later. It’s a real, legal strategy professionals use every day, but the math is lopsided in a way that catches beginners off guard: when you buy a stock, the worst case is losing 100% of your money. When you short one, there’s no ceiling on how much you can lose.',
+    sections: [
+      {
+        heading: 'What "shorting" actually means',
+        body: 'When you short a stock, you\'re borrowing shares from your broker (who borrows them from another investor\'s account) and selling them on the open market right away, at today\'s price. You now owe the broker those exact shares back. Later, you buy the same number of shares on the market and return them — "closing" the position. If the price dropped in between, you buy them back for less than you sold them for, and you pocket the difference. If the price rose, you have to pay more to buy them back than you received, and that\'s your loss.\n\nIt\'s the normal "buy low, sell high" playbook — just in reverse order. You sell high first, and hope to buy low later.',
+      },
+      {
+        heading: 'A number example, step by step',
+        body: 'Say a stock is trading at $50 and you short 10 shares. Your broker sells them for you, and $500 lands in your account (though it\'s held as collateral, not spending money). If the stock drops to $30, you buy 10 shares back for $300, return them to the lender, and keep the $200 difference, minus fees.\n\nBut if the stock rises to $80 instead, you still have to buy back those 10 shares to return them — now for $800. That\'s a $300 loss on a $500 bet. And if the stock keeps climbing to $150, or $300, or higher, your loss keeps growing right along with it. There\'s no point at which the position "runs out" of room to lose more.',
+      },
+      {
+        heading: 'Why the risk is upside-down compared to buying',
+        body: 'When you buy a stock for $500, the absolute worst case is the company goes to $0 and you lose your $500 — 100%, and not a dollar more. Your downside is capped by the fact that a stock price can\'t go below zero.\n\nA stock price, on the other hand, has no official ceiling. It can double, triple, or go up 20x if enough buyers pile in. Since a short seller\'s loss grows every dollar the stock rises, that loss is technically unlimited. This asymmetry — capped risk when you buy, uncapped risk when you short — is the single biggest reason shorting is considered an advanced, high-risk strategy rather than just "investing in reverse."',
+      },
+      {
+        heading: 'The costs and paperwork most beginners don\'t know exist',
+        body: 'You can\'t short a stock in a Roth IRA, a traditional 401(k), or a custodial account for a minor — shorting requires a margin account, and retirement and custodial accounts generally aren\'t allowed to use margin at all. You also need your broker\'s approval, since shorting is flagged as higher-risk than regular buying.\n\nOnce approved, you\'ll generally need to post a chunk of your own cash as collateral — brokers typically require well over half the value of the position upfront, and will demand more cash (a "margin call") if the trade moves against you, often forcing you to close the position at the worst possible moment if you can\'t cover it. On top of that, you pay a borrow fee to rent the shares (which spikes for heavily-shorted "hard to borrow" stocks) and you\'re on the hook for reimbursing any dividends the company pays out while you\'re short — all of which eats into any profit even when you call the direction correctly.',
+      },
+      {
+        heading: 'Short squeezes: when the bet blows up all at once',
+        body: 'A short squeeze happens when a heavily-shorted stock starts rising, and short sellers rush to buy back shares to cut their losses before they grow further — but that wave of buying pushes the price up even more, forcing even more shorts to buy back in a feedback loop. GameStop in January 2021 is the textbook case: the stock had enormous short interest, a wave of retail buyers piled in, and the price exploded from under $20 to several hundred dollars in a matter of weeks as short sellers scrambled to cover, locking in massive losses along the way.\n\nThe lesson isn\'t just "meme stocks are weird" — it\'s that a crowded short bet can turn into forced buying that has nothing to do with the company\'s actual business, and it can happen fast enough that there\'s no graceful way out.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Confirm you actually have an approved margin account — shorting isn\'t available in a Roth IRA, 401(k), or custodial account.\n2. Make sure you understand your loss has no cap, unlike buying a stock, where the most you can lose is what you put in.\n3. Budget for borrow fees, margin interest, and any dividends you\'ll owe — they chip away at profit even on a correct call.\n4. Have real cash set aside to cover a margin call on short notice, or your broker can close the position for you at a loss.\n5. Consider a defined-risk alternative first: buying a put option caps your loss at the premium you paid, and an inverse ETF caps your loss at what you invested — neither can produce the unlimited loss a direct short can.\n6. If you can\'t check off the above with confidence, this isn\'t a beginner strategy — the overwhelming majority of new investors have no business shorting individual stocks.',
+      },
+    ],
+    relatedTerms: ['Short Selling', 'Margin', 'Short Interest', 'Leverage', 'Volatility'],
+    faq: [
+      {
+        q: 'Can you lose more money than you put in by shorting a stock?',
+        a: 'Yes. Because a stock\'s price has no ceiling, a short seller\'s potential loss is uncapped — unlike buying a stock, where the most you can lose is 100% of what you invested.',
+      },
+      {
+        q: 'Can you short a stock in a Roth IRA?',
+        a: 'No. Shorting requires a margin account, and retirement accounts like Roth IRAs and 401(k)s — along with custodial accounts for minors — generally aren\'t permitted to use margin.',
+      },
+      {
+        q: 'What caused the GameStop short squeeze?',
+        a: 'GameStop had an unusually large amount of its shares already sold short. A surge of retail buying pushed the price up, forcing short sellers to buy shares back to limit their losses — and that forced buying pushed the price up even further in a feedback loop.',
+      },
+      {
+        q: 'Is there a safer way to bet against a stock than shorting it?',
+        a: 'Buying a put option is the common alternative — your maximum loss is limited to the premium you paid for the option, rather than being unlimited like a direct short position.',
+      },
+    ],
+  },
 ]
 
