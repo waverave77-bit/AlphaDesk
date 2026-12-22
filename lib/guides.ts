@@ -8540,5 +8540,61 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'what-is-buying-on-margin-how-does-a-margin-call-work',
+    title: 'What Is Buying on Margin, and How Does a Margin Call Work?',
+    metaTitle: 'Buying on Margin Explained: Leverage, Interest, and Margin Calls',
+    description:
+      'Margin lets you borrow from your broker to buy more stock than your cash covers — doubling your gains and your losses. Here’s exactly how the borrowing, the interest, and the dreaded margin call actually work.',
+    date: '2026-12-22',
+    category: 'Investing',
+    intro:
+      'A regular brokerage account only lets you buy what you can pay for in cash. A margin account removes that ceiling — your broker lends you money against your existing stocks and cash so you can buy even more, which sounds like a shortcut to bigger returns. It is, right up until the trade moves against you — at which point the same borrowed money that boosted your gains boosts your losses just as fast, and your broker can sell your positions without asking first.',
+    sections: [
+      {
+        heading: 'What “buying on margin” actually means',
+        body: 'A margin account lets you borrow cash from your broker — using the stocks and cash already in your account as collateral — to buy more securities than your own money could cover. It’s a real loan, with real interest, secured by your portfolio instead of a house or a car.\n\nRegulation T, a Federal Reserve rule, caps how much you can borrow for a new stock purchase: you have to put up at least 50% of the purchase price yourself, which means a broker can lend you the other half. Put up $5,000 of your own cash and a broker can lend you another $5,000, letting you buy $10,000 of stock instead of $5,000. That’s 2-to-1 leverage — your buying power just doubled, and so did your exposure to every move the stock makes next.',
+      },
+      {
+        heading: 'Maintenance margin and the dreaded margin call',
+        body: 'Buying on margin isn’t a one-time rule that only applies the day you buy — it creates an ongoing requirement called maintenance margin. FINRA sets a legal minimum of 25%, meaning your own equity in the position can never fall below a quarter of its total value, but most brokers set their own house minimum well above that — often 30–40%, and sometimes higher for volatile or concentrated positions.\n\nIf the stock drops enough that your equity slips below that line, your broker issues a margin call: a demand that you deposit more cash, or sell something, immediately to bring your equity back up. If you don’t meet the call fast enough, your broker has the right to sell your positions for you — without asking permission and without waiting for a price you’d like — to protect its own loan. That can mean losing the exact stock you wanted to hold onto, at the worst possible moment, to cover shares you borrowed money to buy in the first place.',
+      },
+      {
+        heading: 'A number example of leverage cutting both ways',
+        body: 'Say you have $10,000 and buy $10,000 of stock with cash — no margin. A 20% rise makes you $2,000, a 20% return on your money. A 20% drop costs you $2,000, also 20%. Simple.\n\nNow say you use that same $10,000 as collateral to borrow another $10,000 on margin, buying $20,000 of stock total. A 20% rise now nets you $4,000 on your original $10,000 — a 40% return, because the gain applies to the full $20,000 position. But a 20% drop now costs you $4,000 too — a 40% loss on money you actually put in, before even counting the interest owed on the borrowed half. Leverage multiplies the stock’s real-world move by your borrowing ratio, in both directions, every single time.',
+      },
+      {
+        heading: 'Margin interest is a real, compounding cost — not a one-time fee',
+        body: 'Borrowed money on margin isn’t free. Brokers charge margin interest on whatever you’ve borrowed, and rates vary a lot by broker and by how large your balance is — generally in the high single digits to low double digits annually, often tiered so bigger balances get a slightly better rate. That interest accrues daily and gets charged to your account, typically monthly, whether your stock goes up, down, or sideways.\n\nWhich means a stock that just sits flat is quietly costing you money the entire time you’re borrowed against it, and a stock that creeps up slowly might not even outrun the interest bill. Margin only makes financial sense when you’re confident enough in a position that you believe its return will clear the cost of borrowing — plus a real cushion for being wrong.',
+      },
+      {
+        heading: 'Where margin shows up beyond just “buy more stock”',
+        body: 'Margin accounts are the gateway to a few other advanced moves worth knowing about even if you never plan to use them. Short selling a stock requires a margin account, since you’re borrowing shares instead of cash. Trading many options strategies also requires margin approval. And frequent same-day trading inside a margin account can trigger the “pattern day trader” rule — if you execute four or more day trades within five business days, you’re required to keep a minimum of $25,000 of equity in the account, or your broker can restrict your trading until you do.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Know whether your account is a cash account or a margin account — many brokers default new accounts to margin-enabled even if you never intend to borrow.\n2. Before borrowing anything, check your broker’s specific maintenance margin requirement — it’s often higher than FINRA’s 25% legal minimum.\n3. Calculate your actual leverage ratio, not just the dollar amount — doubling your buying power doubles your risk, not just your potential reward.\n4. Look up your broker’s current margin interest rate and do the math on what a flat or slow-moving position actually costs you to hold.\n5. Keep real cash on hand outside the position so a margin call doesn’t force you to sell at the worst possible time.\n6. As a beginner, the simplest and often smartest move is to skip margin borrowing entirely until you fully understand forced liquidation and have the cash buffer to never face one.',
+      },
+    ],
+    relatedTerms: ['Margin', 'Leverage', 'Volatility', 'Drawdown', 'Risk/Reward Ratio'],
+    faq: [
+      {
+        q: 'What triggers a margin call?',
+        a: 'Your account equity falling below your broker’s maintenance margin requirement — FINRA sets 25% as the legal minimum, though many brokers require more — after a position you bought on margin drops in value.',
+      },
+      {
+        q: 'What happens if you ignore a margin call?',
+        a: 'Your broker can sell your positions without further notice or your permission to bring your account back above the maintenance requirement, even at a bad price and even if it’s not the position you would have chosen to sell.',
+      },
+      {
+        q: 'Can you lose more money than you invested by buying on margin?',
+        a: 'Yes. Because you owe the borrowed money back regardless of what the stock does, a big enough drop can wipe out your own cash and still leave you owing your broker money — unlike buying stock outright, where the most you can lose is 100% of what you put in.',
+      },
+      {
+        q: 'Is buying on margin the same thing as options trading?',
+        a: 'No, though both require broker approval and carry extra risk. Margin is simply borrowing cash to buy more of a regular stock or ETF; options are a separate type of contract. Many options strategies happen to also require a margin account, which is why the two get grouped together.',
+      },
+    ],
+  },
 ]
 
