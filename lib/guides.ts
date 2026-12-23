@@ -8596,5 +8596,57 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'can-you-buy-part-of-a-share-how-fractional-shares-work',
+    title: 'Can You Buy Part of a Share? How Fractional Shares Actually Work',
+    metaTitle: 'Fractional Shares Explained: How to Buy Part of a Stock',
+    description:
+      'You’ve got $20, not $3,000 for a share of a pricey stock. Here’s how fractional shares let you buy a slice of any company — and the fine print that trips people up.',
+    date: '2026-12-23',
+    category: 'Investing',
+    intro:
+      'You open a brokerage app, search a stock you actually recognize, and the price per share is way more than you have to invest. Good news: you almost never have to buy a whole share. Fractional shares let you own a literal slice of a company — down to a few dollars’ worth — and most major brokers have offered them for years now. Here’s how the slice actually gets created, and the handful of rules that come with owning less than one full share.',
+    sections: [
+      {
+        heading: 'A fractional share is exactly what it sounds like',
+        body: 'Instead of buying whole shares, you tell your broker a dollar amount — say, $20 — and it buys however much of a share that money covers at the current price. If a stock trades at $200, your $20 buys exactly 0.1 shares. You now own one-tenth of a share, with the same proportional claim on that company’s future gains, losses, and dividends as someone holding a thousand whole shares.\n\nThis matters most for expensive stocks. A single share of a company trading north of $1,000 used to lock out anyone without four figures to spend. Fractional investing removed that barrier — the amount of money you have decides how much you buy, not the sticker price of one share.',
+      },
+      {
+        heading: 'How the order actually gets filled behind the scenes',
+        body: 'When you place a dollar-based ("notional") order, your brokerage buys whole shares in bulk on the open market, then divides the ownership internally so each customer’s account reflects their exact fractional slice. You’re not trading directly with another investor for 0.1 of a share — the stock exchange itself only trades in whole shares. Your broker is doing the division and record-keeping on its own books.\n\nBecause of that, fractional shares usually settle a little differently than whole-share trades, and most brokers only support fractional buying and selling for a defined list of stocks and ETFs — typically large, liquid, well-known names — rather than every ticker on the market. Thinly traded or newly listed stocks are often excluded.',
+      },
+      {
+        heading: 'What’s different about owning a fraction instead of a whole share',
+        body: 'Dividends still work exactly as you’d expect: if a company pays $4 per full share and you own 0.1 shares, you get $0.40, automatically, same as anyone else. Stock splits adjust your fraction proportionally too — you never lose value just because your position isn’t a whole number.\n\nTwo real differences to know. First, voting rights on fractional shares are limited or nonexistent at most brokers — annual shareholder votes are a non-issue for most teen and beginner investors anyway, but it’s worth knowing you likely can’t vote on a fraction. Second, and more practically: if you ever transfer your account to a different broker, fractional shares don’t always move over cleanly. Some receiving brokers don’t accept fractional positions through a standard transfer, which can mean your broker sells the fractional portion for cash before the transfer completes — a taxable event you didn’t choose the timing of. It’s worth checking a broker’s transfer policy before you move an account that holds a lot of fractional positions.',
+      },
+      {
+        heading: 'Why fractional shares are a genuinely good tool for small, regular investing',
+        body: 'Fractional shares pair naturally with investing a fixed amount on a schedule rather than waiting to save up for a whole share. Putting $25 into an ETF every payday buys a slightly different fraction each time depending on the price that day — you’re never sitting on uninvested cash just because $25 didn’t divide evenly into whole shares.\n\nIt also makes real diversification possible with small amounts. Owning tiny slices of 10 different companies, instead of one whole share of a single cheaper stock, spreads your risk the same way a much larger portfolio would — you don’t need thousands of dollars to stop being overexposed to one company’s bad quarter.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Check that your specific broker supports fractional shares before assuming a stock is out of reach — most major apps do, but the list of eligible stocks/ETFs varies by broker.\n2. Place orders by dollar amount ("buy $25 of X") rather than trying to calculate the exact fraction yourself — the broker does the math.\n3. Before transferring a brokerage account, ask the new broker whether it accepts incoming fractional shares, so you’re not surprised by a forced sale.\n4. Don’t let "I can only afford a fraction" stop you from diversifying — a handful of small slices across different companies or ETFs beats one whole share of whatever happens to be cheap.\n5. Turn on automatic recurring buys if your broker offers them — fractional shares make a fixed weekly or monthly dollar amount painless to invest consistently.',
+      },
+    ],
+    relatedTerms: ['Stock', 'Share', 'ETF', 'Dollar-Cost Averaging', 'Diversification'],
+    faq: [
+      {
+        q: 'Can I buy $10 of Apple or Amazon stock?',
+        a: 'Yes, as long as your broker supports fractional shares for that stock — most major brokers do for large, well-known companies. Your $10 simply buys whatever fraction of a share that amount covers at the current price.',
+      },
+      {
+        q: 'Do fractional shares pay dividends?',
+        a: 'Yes. Dividends are paid proportionally — if you own 0.25 of a share, you get a quarter of the per-share dividend, deposited automatically just like a whole share.',
+      },
+      {
+        q: 'Can you lose money on a fractional share transfer between brokers?',
+        a: 'You generally don’t lose value, but some brokers can’t accept fractional positions in an incoming transfer and will sell them for cash instead — which can trigger a taxable gain or loss you didn’t plan for. Check the policy before transferring.',
+      },
+      {
+        q: 'Do fractional shares come with voting rights?',
+        a: 'Usually not, or only in a limited way — most brokers don’t pass through shareholder voting rights for fractional positions. It rarely matters for small investors, but it’s a real difference from owning a whole share.',
+      },
+    ],
+  },
 ]
 
