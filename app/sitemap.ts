@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next'
 import { TERMS, termToSlug } from '@/lib/glossary-terms'
 import { GUIDES } from '@/lib/guides'
+import { LANGS } from '@/lib/landing-copy'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = process.env.NEXT_PUBLIC_URL ?? 'https://www.mrguyinvests.com'
@@ -9,6 +10,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     // ── Public marketing pages ─────────────────────────────────────────
     { url: base,                        lastModified: now, changeFrequency: 'daily',   priority: 1.0 },
+    // Translated homepages
+    ...LANGS.filter(l => l !== 'en').map(l => ({ url: `${base}/${l}`, lastModified: now, changeFrequency: 'weekly' as const, priority: 0.8 })),
     { url: `${base}/glossary`,          lastModified: now, changeFrequency: 'weekly',  priority: 0.9 },
     { url: `${base}/register`,          lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
 
