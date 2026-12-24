@@ -8597,6 +8597,62 @@ export const GUIDES: Guide[] = [
     ],
   },
   {
+    slug: 'what-is-buy-here-pay-here-car-financing-why-is-it-risky',
+    title: 'What Is "Buy Here, Pay Here" Car Financing, and Why Is It So Risky?',
+    metaTitle: 'Buy Here, Pay Here Car Loans: The Real Cost and Repossession Risk',
+    description:
+      'No credit check, drive today — that’s the pitch at a buy here, pay here lot. Here’s how the financing actually works, and why it rarely helps your credit.',
+    date: '2026-12-24',
+    category: 'Credit',
+    intro:
+      'You’ve got no credit history, maybe a repossession or two in your past, and a "buy here, pay here" lot is the only place that said yes without a credit check. You drive off the same day. What usually doesn’t get explained up front is that the dealer is also the bank, the price tag was built around your weekly payment rather than the car’s actual value, and a missed payment can shut the engine off from a satellite. Here’s what’s actually going on.',
+    sections: [
+      {
+        heading: 'The dealer and the lender are the same company',
+        body: 'At a normal dealership, the dealer sells you the car and a separate bank or credit union lends you the money, which is why your credit score matters — the bank is evaluating you independently. At a "buy here, pay here" (BHPH) lot, the dealership itself finances the loan and services it in-house, with no outside lender involved at any point.\n\nThat’s the entire pitch: because the dealer isn’t answering to a bank’s underwriting rules, they can approve almost anyone, regardless of credit history, past repossessions, or even a recent bankruptcy. The tradeoff is that the dealer now controls every part of the deal — the price of the car, the interest rate, the payment schedule, and what happens if you fall behind — with far less outside oversight than a traditional auto loan.',
+      },
+      {
+        heading: '"Payment packing": the price is built backward from what you can afford weekly',
+        body: 'Traditional financing starts with a car’s price and calculates a monthly payment from it. Many BHPH lots work the opposite direction: they figure out the biggest weekly or biweekly payment you can plausibly make, then price the car — and the loan’s interest — to extract the maximum amount over the loan term. Industry insiders call this "payment packing."\n\nThe result is that BHPH cars are frequently priced well above their actual trade-in or resale value, on top of carrying some of the highest interest rates allowed in the used-car lending market — often near the legal maximum for the state, since BHPH buyers are considered the highest-risk customers a dealer can finance. A car worth a few thousand dollars on the open market can end up costing far more than that once the markup and interest are added together.',
+      },
+      {
+        heading: 'Weekly payments, in person, and a device that can shut off the engine',
+        body: 'Instead of one monthly auto-draft like a bank loan, BHPH payments are commonly due weekly or biweekly, and some lots require you to pay in person at the dealership rather than online. Miss the in-person routine and you’re already behind before the money itself is even an issue.\n\nMost BHPH lenders also install a GPS tracker and a "starter interrupt device" on the car as a condition of the loan. If a payment is late, the dealer can remotely disable the ignition — sometimes with only a short warning window — stranding you wherever the car happens to be. These devices are legal and disclosed in the loan paperwork, but they hand the lender a repossession tool far more immediate than anything a traditional auto lender uses.',
+      },
+      {
+        heading: 'Paying on time usually doesn’t build your credit score',
+        body: 'This is the part that surprises people most: many buy here, pay here dealers don’t report payment history to the three major credit bureaus — Equifax, Experian, and TransUnion — at all. You can make every weekly payment on time for three years and see zero improvement in your credit score, because the account was never reported in the first place.\n\nA handful of BHPH lots do report to at least one bureau, so it’s worth asking directly and getting it in writing before you sign — but assume it won’t report unless you’ve confirmed otherwise. If credit-building is part of why you’re financing a car at all, a loan that never reports defeats that purpose entirely.',
+      },
+      {
+        heading: 'If it goes wrong, you can lose the car and still owe money',
+        body: 'Because the loan-to-value ratio is often stretched so high — financing a marked-up car at a steep interest rate — many BHPH borrowers are "upside down" (owing more than the car is worth) for most or all of the loan. If the car is repossessed after missed payments, the dealer resells it, usually at auction for less than what’s owed, and can then bill you for the "deficiency balance" — the gap between what you owed and what the resale covered.\n\nThat means repossession isn’t the end of the debt. You can lose the car, lose every payment you already made, and still owe a lender money on a vehicle you no longer have — plus damage to your credit if the account was ever reported, or a referral to collections if it wasn’t.',
+      },
+      {
+        heading: 'Your checklist before you consider a buy here, pay here lot',
+        body: '1. Check a credit union first — many offer secured or credit-builder auto loans specifically for thin or damaged credit, usually at a fraction of a typical BHPH rate.\n2. Ask directly: "Do you report payment history to Equifax, Experian, and TransUnion?" Get the answer in writing, not just verbally.\n3. Price the exact same car (year, make, model, mileage) on a site like Kelley Blue Book before you negotiate — know the real value before hearing the lot’s number.\n4. Ask for the total cost of the loan (price plus all interest over the full term), not just the weekly payment — a low weekly number can hide a huge total cost.\n5. Ask whether the car has a GPS tracker or starter interrupt device installed, and what the exact grace period is before it can disable the car.\n6. If you have any way to bring a cosigner or build a few months of on-time rent/phone bill history first, a traditional lender may beat BHPH entirely — it’s worth the delay.',
+      },
+    ],
+    relatedTerms: ['Credit Rating', 'Leverage', 'Liquidity', 'Federal Reserve'],
+    faq: [
+      {
+        q: 'Does buy here, pay here financing build your credit?',
+        a: 'Usually not. Many BHPH dealers never report payment history to Equifax, Experian, or TransUnion, so on-time payments can go completely unrecorded. Ask the dealer directly and get it in writing before assuming it will help your score.',
+      },
+      {
+        q: 'Why are buy here, pay here cars so expensive?',
+        a: 'The dealer is also the lender, so there’s no outside bank checking the price or rate. Many lots use a practice called "payment packing" — pricing the car and loan around the biggest payment you can afford rather than the car’s actual value — which often means paying well above market price plus a high interest rate.',
+      },
+      {
+        q: 'Can a buy here, pay here dealer shut off my car remotely?',
+        a: 'Often, yes. Many BHPH loans require a GPS tracker and a starter interrupt device as a condition of financing, which lets the dealer remotely disable the ignition if a payment is late — sometimes after only a short grace period.',
+      },
+      {
+        q: 'What happens if a buy here, pay here car gets repossessed?',
+        a: 'You don’t just lose the car. The dealer typically resells it, often at auction for less than you owed, and can bill you for the remaining "deficiency balance" on top of losing every payment you already made.',
+      },
+    ],
+  },
+  {
     slug: 'can-you-buy-part-of-a-share-how-fractional-shares-work',
     title: 'Can You Buy Part of a Share? How Fractional Shares Actually Work',
     metaTitle: 'Fractional Shares Explained: How to Buy Part of a Stock',
