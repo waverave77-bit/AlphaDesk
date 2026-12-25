@@ -8704,5 +8704,61 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'do-stock-buybacks-actually-benefit-shareholders-or-just-executives',
+    title: 'Do Stock Buybacks Actually Benefit Shareholders, or Just Executives?',
+    metaTitle: 'Stock Buybacks Explained: Who Actually Benefits?',
+    description:
+      'Companies spend hundreds of billions a year buying back their own stock. Here’s how buybacks really work, who benefits, and when they backfire.',
+    date: '2026-12-25',
+    category: 'Investing',
+    intro:
+      'Open a company’s earnings report and you’ll see it: a multi-billion dollar “share repurchase program” announced right alongside the quarterly numbers. It sounds like a gift to shareholders — the company spending its own cash to buy its own stock. Sometimes it is. Sometimes it’s a way to flatter the numbers executives get paid on. Here’s how to tell the difference.',
+    sections: [
+      {
+        heading: 'How a buyback actually works',
+        body: 'A buyback (or “share repurchase”) is exactly what it sounds like: the company uses its own cash to buy shares of its own stock on the open market, the same way any other investor would. Once it owns those shares, it typically retires them — meaning they’re cancelled and no longer exist. Fewer shares outstanding means every share left over represents a slightly bigger slice of the same company.\n\nThis is different from a dividend in one key way: a dividend sends cash directly to every shareholder, whether they want it or not. A buyback only sends cash to the shareholders who choose to sell into it. If you hold on, you don’t get a check — you just end up owning a bigger percentage of a smaller company.',
+      },
+      {
+        heading: 'The honest case for buybacks: flexibility and tax timing',
+        body: 'Companies generally prefer buybacks over dividends for two real reasons. First, flexibility: cutting or pausing a dividend is treated by the market as a five-alarm fire — a signal something is badly wrong — so companies that raise dividends feel locked into paying them forever. A buyback program can be slowed, paused, or cancelled quietly in a bad quarter with far less drama.\n\nSecond, tax timing. A dividend is a taxable event the moment it’s paid, whether or not you wanted the cash that year. A buyback isn’t taxable to you at all unless you personally decide to sell your shares — and even then, you only pay tax on the gain, not the whole payment. For a long-term holder who doesn’t plan on selling, that’s a real advantage: the value shows up as a higher ownership percentage instead of a taxable check.',
+      },
+      {
+        heading: 'The optics problem: buybacks can inflate EPS without real growth',
+        body: 'Here’s the part that makes buybacks controversial. Earnings per share (EPS) is net income divided by the number of shares outstanding — and a buyback changes the bottom of that fraction without touching the top.\n\nSay a company earns $1 billion in profit with 1 billion shares outstanding — EPS of $1.00. If it spends cash to buy back 10% of its shares, net income is still $1 billion, but now it’s divided across 900 million shares. EPS jumps to about $1.11 — an 11% “increase” without the business selling a single extra product. Since many executive bonus plans are tied directly to EPS targets, buybacks can quietly help management hit pay-outs that have nothing to do with the company actually growing.',
+      },
+      {
+        heading: 'When buybacks actually destroy value',
+        body: 'A buyback is only a good deal for remaining shareholders if the company buys its own stock for less than it’s really worth — the exact same logic as buying any other stock. A company that buys back shares when its stock is expensive is effectively overpaying for its own business, which destroys value for everyone who didn’t sell.\n\nThe clearest real-world example: in the decade before 2020, major US airlines funneled the large majority of their free cash flow into buybacks instead of building up cash reserves. When air travel collapsed in 2020, several of those same airlines needed federal bailouts to survive — cash that buybacks had already sent out the door to shareholders who sold years earlier. A buyback doesn’t build a safety net; it spends one.',
+      },
+      {
+        heading: 'The rules companies have to follow',
+        body: 'Buybacks are legal but regulated. Under SEC Rule 10b-18, a company gets a “safe harbor” from accusations of manipulating its own stock price if it sticks to a few conditions: using a single broker per day, avoiding trades right at the market open or close, never bidding above the highest independent price in the market, and keeping daily purchases under a volume cap tied to the stock’s recent average trading activity. Stray outside those lines and a buyback can draw regulatory scrutiny.\n\nThere’s also a cost built in now: since 2023, the Inflation Reduction Act imposed a 1% federal excise tax on net stock buybacks by public companies. It’s not large enough to stop buybacks, but it’s a real signal that lawmakers see them as a policy lever, not just a routine corporate decision.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Don’t assume a buyback announcement alone is bullish — check whether the company is buying when its stock looks cheap or expensive relative to its own history.\n2. Watch for EPS growth that comes from a shrinking share count rather than rising profit — read the earnings report, not just the EPS headline.\n3. Compare how a company splits cash between dividends, buybacks, and reinvesting in the business — a company with no growth ideas and a huge buyback program is a different story than one still expanding.\n4. Remember a buyback only pays you if you sell. If you’re a long-term holder, your “payment” is a larger ownership slice, not cash.\n5. Check whether a company piling into buybacks is also carrying rising debt to fund them — that combination is a warning sign, not a growth story.',
+      },
+    ],
+    relatedTerms: ['Buyback', 'Dividend', 'EPS', 'P/E Ratio', 'Market Cap'],
+    faq: [
+      {
+        q: 'Are stock buybacks better than dividends for investors?',
+        a: 'It depends on your situation. Buybacks give you control over when you’re taxed — only if you sell — while dividends are taxed in the year you receive them whether you wanted the cash or not. Neither is automatically better; it comes down to whether you want steady cash now or a larger ownership stake later.',
+      },
+      {
+        q: 'Do stock buybacks make a stock price go up?',
+        a: 'They can, mainly because reducing the share count tends to lift earnings per share, which is one of the most-watched numbers in a stock’s valuation. But a higher EPS from a shrinking share count isn’t the same as the business actually growing, so the price effect doesn’t always reflect real improvement.',
+      },
+      {
+        q: 'Is there a tax on stock buybacks?',
+        a: 'Yes — since 2023, US public companies pay a 1% federal excise tax on their net stock buybacks under the Inflation Reduction Act. That’s a tax on the company, not on individual shareholders, who are only taxed if and when they personally sell shares for a gain.',
+      },
+      {
+        q: 'Can a stock buyback hurt a company?',
+        a: 'Yes, if a company buys back shares at an inflated price or takes on debt to fund the buyback instead of investing in the business. Several major airlines spent heavily on buybacks in the decade before 2020 and then needed government bailouts when revenue collapsed — cash that had already gone out the door.',
+      },
+    ],
+  },
 ]
 
