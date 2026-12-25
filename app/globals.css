@@ -366,3 +366,9 @@ body {
     border-radius: 2px;
   }
 }
+
+/* Site translator: hide Google's own toolbar (our language menu replaces it). */
+.skiptranslate iframe, .goog-te-banner-frame { display: none !important; }
+body { top: 0 !important; }
+/* Letter spacing breaks joined Arabic letters. */
+[dir='rtl'] * { letter-spacing: normal !important; }

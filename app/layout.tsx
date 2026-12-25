@@ -10,6 +10,7 @@ import { Analytics } from '@vercel/analytics/react'
 import { SpeedInsights } from '@vercel/speed-insights/next'
 import CookieNotice from '@/components/CookieNotice'
 import ActivityTracker from '@/components/ActivityTracker'
+import LanguagePicker from '@/components/LanguagePicker'
 
 const inter = Inter({ subsets: ['latin'] })
 // Brand display + mono (arcade-pixel identity). Exposed as CSS vars so any
@@ -126,6 +127,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             {children}
             <Toaster />
             <ActivityTracker />
+            <LanguagePicker />
             <CookieNotice />
             <Analytics />
             <SpeedInsights />

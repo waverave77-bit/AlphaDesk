@@ -21,7 +21,7 @@ export default function PrivacyPage() {
       <main className="max-w-3xl mx-auto px-6 py-16">
         <div className="mb-10">
           <h1 className="text-4xl font-bold mb-3 text-white">Privacy Policy</h1>
-          <p className="text-gray-400 text-sm">Effective date: May 25, 2026</p>
+          <p className="text-gray-400 text-sm">Effective date: December 25, 2026</p>
         </div>
 
         {/* 1. Who We Are */}
@@ -194,6 +194,14 @@ export default function PrivacyPage() {
               include government access to data. The same session-only retention applies on our end;
               DeepSeek&apos;s policies govern their handling. EEA/UK users should be aware that
               no EU adequacy decision exists for China.
+            </p>
+            <p>
+              <strong className="text-white">Google Translate</strong> — only if you choose a
+              language other than English from the language menu. The text shown on your screen,
+              which on account pages can include your name and portfolio details, is then sent to
+              Google to be translated, under Google&apos;s privacy policy. Your language choice is
+              saved in a cookie. Choose English to turn translation off. (The translated homepages
+              themselves do not use Google Translate.)
             </p>
             <p>
               <strong className="text-white">Third-party market data providers and SEC EDGAR</strong>{' '}

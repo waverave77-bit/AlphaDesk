@@ -2,10 +2,10 @@
 // To add a language: add a code to LANGS, a LANG_NAMES entry,
 // and a Copy object below — /<code> is generated automatically.
 
-export const LANGS = ['en', 'es', 'fr', 'pt', 'de'] as const
+export const LANGS = ['en', 'es', 'fr', 'pt', 'de', 'ar'] as const
 export type Lang = (typeof LANGS)[number]
-export const LANG_NAMES: Record<Lang, string> = { en: 'English', es: 'Español', fr: 'Français', pt: 'Português', de: 'Deutsch' }
-export const LANG_LOCALES: Record<Lang, string> = { en: 'en_US', es: 'es_ES', fr: 'fr_FR', pt: 'pt_BR', de: 'de_DE' }
+export const LANG_NAMES: Record<Lang, string> = { en: 'English', es: 'Español', fr: 'Français', pt: 'Português', de: 'Deutsch', ar: 'العربية' }
+export const LANG_LOCALES: Record<Lang, string> = { en: 'en_US', es: 'es_ES', fr: 'fr_FR', pt: 'pt_BR', de: 'de_DE', ar: 'ar_AR' }
 
 export interface Copy {
   title: string
@@ -161,7 +161,7 @@ export const COPY: Record<Lang, Copy> = {
     finalTitle: 'Pasa de la confusión a la confianza.',
     finalSub: 'Únete a los principiantes que aprenden a invertir de forma divertida, una pequeña lección a la vez.',
     nav: { dictionary: 'Diccionario', guides: 'Guías', learn: 'Aprender', challenge: 'Desafío $100K', markets: 'Mercados', privacy: 'Privacidad', terms: 'Términos' },
-    note: 'Las lecciones, guías y la app están disponibles en inglés.',
+    note: '',
   },
   fr: {
     title: 'Mr. Guy Invests — Apprenez à investir en vous amusant',
@@ -217,7 +217,7 @@ export const COPY: Record<Lang, Copy> = {
     finalTitle: 'De la confusion à la confiance.',
     finalSub: 'Rejoignez les débutants qui apprennent à investir en s’amusant, une petite leçon à la fois.',
     nav: { dictionary: 'Dictionnaire', guides: 'Guides', learn: 'Apprendre', challenge: 'Défi 100 000 $', markets: 'Marchés', privacy: 'Confidentialité', terms: 'Conditions' },
-    note: 'Les leçons, guides et l’application sont disponibles en anglais.',
+    note: '',
   },
   pt: {
     title: 'Mr. Guy Invests — Aprenda a investir de forma divertida',
@@ -273,7 +273,7 @@ export const COPY: Record<Lang, Copy> = {
     finalTitle: 'Saia da confusão e ganhe confiança.',
     finalSub: 'Junte-se aos iniciantes que aprendem a investir de forma divertida, uma pequena lição por vez.',
     nav: { dictionary: 'Dicionário', guides: 'Guias', learn: 'Aprender', challenge: 'Desafio $100K', markets: 'Mercados', privacy: 'Privacidade', terms: 'Termos' },
-    note: 'As lições, guias e o app estão disponíveis em inglês.',
+    note: '',
   },
   de: {
     title: 'Mr. Guy Invests — Investieren lernen mit Spaß',
@@ -329,6 +329,62 @@ export const COPY: Record<Lang, Copy> = {
     finalTitle: 'Von verwirrt zu selbstsicher.',
     finalSub: 'Schließ dich den Einsteigern an, die mit Spaß investieren lernen, eine kleine Lektion nach der anderen.',
     nav: { dictionary: 'Lexikon', guides: 'Ratgeber', learn: 'Lernen', challenge: '100.000-$-Challenge', markets: 'Märkte', privacy: 'Datenschutz', terms: 'AGB' },
-    note: 'Lektionen, Ratgeber und die App sind auf Englisch verfügbar.',
+    note: '',
+  },
+  ar: {
+    title: 'Mr. Guy Invests — تعلّم الاستثمار بطريقة ممتعة',
+    description: 'Mr. Guy Invests هو أسهل طريقة لتعلّم الاستثمار: دروس قصيرة، وحساب تدريبي افتراضي بقيمة 100 ألف دولار، ومعلّم بالذكاء الاصطناعي يشرح أي سهم بلغة بسيطة.',
+    signIn: 'تسجيل الدخول',
+    start: 'ابدأ ←',
+    heroA: 'تعلّم الاستثمار كأنه',
+    heroB: 'لعبة.',
+    heroSub: 'دروس قصيرة، وحساب تدريبي بقيمة 100 ألف دولار، وMr. Guy ليشرح لك كل شيء بلغة بسيطة. لا تحتاج إلى شهادة في المالية. لا مصطلحات معقّدة. ولا مخاطرة حقيقية.',
+    startFree: 'ابدأ مجانًا',
+    lookAround: 'ألقِ نظرة أولًا',
+    noAccount: 'لا تحتاج إلى حساب لتلقي نظرة.',
+    featuresTitle: 'كل ما يحتاجه المبتدئ',
+    featuresSub: 'ست طرق تنقلك من «لا أعرف شيئًا» إلى «فهمت الأمر»، كلها في مكان واحد.',
+    features: [
+      { title: 'تعلّم الأساسيات', desc: 'دروس قصيرة تنقلك من الحيرة إلى الثقة. اجمع نقاط الخبرة، وحافظ على سلسلتك، وارتقِ بمستواك.', badge: 'ابدأ هنا' },
+      { title: 'تحدي الـ100 ألف دولار', desc: 'تدرّب بمبلغ 100,000 دولار افتراضي. أسهم حقيقية وأسعار حقيقية دون أي مخاطرة.', badge: 'مجاني' },
+      { title: 'اسأل Mr. Guy', desc: 'اسأل أي شيء عن أي سهم واحصل على إجابة واضحة وبسيطة، دون سيل من المصطلحات المربكة.' },
+      { title: 'قاموس الاستثمار', desc: 'مكرر الربحية، القيمة السوقية، ضغط البيع على المكشوف: كل مصطلح مربك مشروح ببساطة.' },
+      { title: 'ابحث عن سهم', desc: 'عندما تكون مستعدًا للتعمّق: الأرقام الحقيقية والأخبار والرسوم البيانية لأي شركة.' },
+      { title: 'الأسواق والأرباح', desc: 'اعرف ما يتحرك اليوم وأي الشركات ستعلن نتائجها قريبًا، دون تصفّح لا ينتهي للأخبار المقلقة.' },
+    ],
+    disclaimer: 'لأغراض المعلومات والتعليم فقط. ليست نصيحة مالية. استشر دائمًا مختصًا مؤهلًا قبل الاستثمار.',
+    challengeTag: 'مجاني',
+    challengeTitle: 'تحدي الـ100 ألف دولار',
+    challengeDesc: 'تظن أنك تستطيع التفوق على السوق؟ ابدأ بمبلغ 100,000 دولار افتراضي، وتداول أسهمًا حقيقية بأسعار حقيقية، وتقدّم في لوحة المتصدرين قبل أن تخاطر بدولار حقيقي واحد.',
+    challengeBtn: 'انضم إلى التحدي',
+    faqTitle: 'أسئلة مهمة',
+    faqSub: 'إجابات صادقة قبل أن تسجّل في أي شيء.',
+    faq: [
+      { q: 'هل أحتاج إلى معرفة مسبقة بالاستثمار؟', a: 'لا، وهذا هو الهدف. تبدأ من الصفر بدروس قصيرة للمبتدئين وحساب تدريبي بقيمة 100 ألف دولار. لا تحتاج إلى أي خبرة.' },
+      { q: 'هل سأخسر أموالًا حقيقية؟', a: 'أبدًا. يستخدم تحدي الـ100 ألف دولار أموالًا افتراضية بالكامل، فيمكنك التدرب وارتكاب الأخطاء دون أي مخاطرة.' },
+      { q: 'هل هذه نصيحة مالية؟', a: 'لا. Mr. Guy Invests أداة تعليمية. لا شيء هنا يُعد نصيحة مالية: قم دائمًا ببحثك الخاص واستشر مختصًا مؤهلًا.' },
+      { q: 'هل هو مجاني فعلًا؟', a: 'نعم. الدروس والقاموس وتحدي الـ100 ألف دولار كاملًا مجانية. اشتراك Pro يزيل فقط الحدود اليومية لأدوات الذكاء الاصطناعي مقابل 4.99 دولار شهريًا.' },
+      { q: 'هل أسعار الأسهم لحظية؟', a: 'قد تتأخر الأسعار حتى 15 دقيقة. تحقّق دائمًا من وسيطك قبل تنفيذ صفقة حقيقية.' },
+      { q: 'هل يمكنني إلغاء Pro في أي وقت؟', a: 'نعم، يمكنك الإلغاء في أي وقت دون رسوم، ويبقى اشتراك Pro فعالًا حتى نهاية فترة الفوترة.' },
+    ],
+    pricingTitle: 'ابدأ مجانًا. وارتقِ إن أعجبك.',
+    pricingSub: 'دون بطاقة ائتمان ودون التزام: فائدة حقيقية من اليوم الأول.',
+    free: 'مجاني',
+    perMonth: '/شهريًا',
+    noCard: 'لا حاجة إلى بطاقة ائتمان',
+    freeList: ['كل الدروس ومسار التعلّم', 'تحدي الـ100 ألف دولار (وصول كامل)', 'قاموس الاستثمار', 'الأسواق والأرباح وقائمة المتابعة', '3 محادثات مع Mr. Guy يوميًا', 'تحليلان للأسهم بالذكاء الاصطناعي يوميًا'],
+    startForFree: 'ابدأ مجانًا',
+    mostPopular: 'الأكثر شيوعًا',
+    pro: 'Pro',
+    cancelAnytime: 'ألغِ في أي وقت',
+    proList: ['كل ما في الخطة المجانية', 'محادثة غير محدودة مع Mr. Guy', 'تحليلات أسهم غير محدودة بالذكاء الاصطناعي', 'لا حدود يومية إطلاقًا', 'محفظة ثانية بقيمة 100 ألف دولار', 'ألوان وأزياء حصرية', 'شارة Pro في لوحة المتصدرين'],
+    unlockPro: 'اشترك في Pro — 4.99 دولار',
+    termsTitle: 'حيّرتك كلمة؟ ابدأ من هنا.',
+    termsSub: 'كل مصطلح استثماري مشروح بلغة بسيطة، مجانًا ودون تسجيل.',
+    browseDict: 'تصفّح القاموس كاملًا ←',
+    finalTitle: 'من الحيرة إلى الثقة.',
+    finalSub: 'انضم إلى المبتدئين الذين يتعلمون الاستثمار بمتعة، درسًا صغيرًا في كل مرة.',
+    nav: { dictionary: 'القاموس', guides: 'الأدلة', learn: 'تعلّم', challenge: 'تحدي الـ100 ألف', markets: 'الأسواق', privacy: 'الخصوصية', terms: 'الشروط' },
+    note: '',
   },
 }

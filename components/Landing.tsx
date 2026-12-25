@@ -75,7 +75,7 @@ const FEATURE_TILES = [
 export default function Landing({ lang }: { lang: Lang }) {
   const t = COPY[lang]
   return (
-    <div lang={lang} className="min-h-screen bg-[#fdf3d7] text-[#16130a]">
+    <div lang={lang} dir={lang === 'ar' ? 'rtl' : 'ltr'} translate={lang === 'en' ? undefined : 'no'} className={`${lang === 'en' ? '' : 'notranslate '}min-h-screen bg-[#fdf3d7] text-[#16130a]`}>
 
       {/* Language switcher */}
       <div className="flex flex-wrap justify-end gap-x-3 px-6 pt-3 max-w-6xl mx-auto font-mono text-xs">
