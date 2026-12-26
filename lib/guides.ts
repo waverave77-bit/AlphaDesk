@@ -8760,5 +8760,57 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'how-long-does-bankruptcy-stay-on-your-credit-report',
+    title: 'How Long Does Bankruptcy Stay on Your Credit Report?',
+    metaTitle: 'How Long Does Bankruptcy Stay on Your Credit Report? Ch. 7 vs. 13',
+    description:
+      'Chapter 7 stays on your credit report for up to 10 years, Chapter 13 for about 7. Here’s what each one wipes out, what survives, and how recovery really works.',
+    date: '2026-12-26',
+    category: 'Credit',
+    intro:
+      'Bankruptcy gets talked about like a permanent mark — something that follows you forever and locks you out of credit for good. It doesn’t work that way. The record has an expiration date, not every debt actually goes away, and your score usually starts recovering long before the filing drops off your report.',
+    sections: [
+      {
+        heading: 'Chapter 7 vs. Chapter 13 — the two kinds people actually file',
+        body: 'Chapter 7 is liquidation bankruptcy: a court-appointed trustee can sell off non-exempt assets to pay creditors, and in exchange most remaining unsecured debt (credit cards, medical bills, personal loans) gets discharged — legally erased — usually within a few months of filing. To qualify, you have to pass a "means test" showing your income is low enough relative to your state\'s median; most filers who qualify actually have few assets worth seizing, since basic necessities, a modest car, and often home equity up to a limit are typically protected by state or federal exemptions.\n\nChapter 13 is reorganization bankruptcy: instead of liquidating assets, you propose a repayment plan — usually 3 to 5 years — to pay back some or all of what you owe, often at a reduced amount. It\'s generally for people with steady income who make too much to qualify for Chapter 7, or who want to catch up on something like a mortgage or car loan without losing the asset. You only get the remaining discharge once you\'ve completed the full plan.',
+      },
+      {
+        heading: 'How long each one stays on your credit report',
+        body: 'Under the Fair Credit Reporting Act, a bankruptcy can be reported for up to 10 years from the filing date. In practice, the major credit bureaus (Equifax, Experian, TransUnion) apply that differently depending on which chapter you filed. A Chapter 7 — where debt is wiped out with no repayment — typically stays on your report for the full 10 years. A Chapter 13 — where you actually repaid something — is typically removed after about 7 years, since bureaus treat a completed repayment plan as a somewhat less severe mark than a straight liquidation.\n\nEither way, the clock starts from your filing date, not your discharge date, which usually comes months (Chapter 7) or years (Chapter 13) later. That means a chunk of the "reporting period" has often already passed by the time your debts are actually cleared.',
+      },
+      {
+        heading: 'What actually happens to your score — and how it recovers',
+        body: 'A bankruptcy filing drops your credit score immediately and significantly — generally the higher your score was beforehand, the bigger the point drop, since you had more "good history" to lose. But the hit isn\'t static. Like most negative marks, its effect on your score fades well before it actually falls off your report. Many people who stay current on new accounts and keep balances low see their score climb back into decent ranges within one to two years, even though the bankruptcy itself is still visible to lenders for several more.\n\nThe filing shows up differently depending on who\'s looking. A mortgage lender scrutinizing years of history will weigh it heavily for a long time. A store credit card issuer running an automated approval model might approve you again within a year or two, especially once you\'ve shown a track record of on-time payments afterward.',
+      },
+      {
+        heading: 'What bankruptcy wipes out — and what it doesn\'t',
+        body: 'Bankruptcy discharges most unsecured debt: credit cards, personal loans, medical bills, and old utility bills are the classic examples. What it generally does not wipe out: most federal and private student loans (dischargeable only through a separate, harder-to-win "undue hardship" process), recent income taxes, child support, alimony, and most court-ordered restitution or fines. Secured debt like a car loan or mortgage is a special case — you can discharge your personal obligation to pay, but the lender can still repossess or foreclose on the collateral if you stop making payments on it.\n\nThis is the part people miss most: filing bankruptcy to specifically escape student loans almost never works the way people assume it does. If student debt is the main problem, income-driven repayment or forgiveness programs are usually the more realistic path, not bankruptcy.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Know which chapter you\'re dealing with — Chapter 7 reports for up to 10 years, Chapter 13 for about 7 — and mark both the filing date and the (later) discharge date on a calendar.\n2. Don\'t assume bankruptcy erases everything — check which specific debts (student loans, recent taxes, support obligations) are excluded before you file.\n3. Pull your credit report after discharge to confirm every included account shows "discharged in bankruptcy" with a $0 balance — creditors sometimes report it incorrectly, and that\'s a dispute-worthy error.\n4. Start rebuilding immediately with a secured credit card or credit-builder loan, and pay everything on time — the score recovery often outpaces the report timeline by years.\n5. Avoid any "pay to remove your bankruptcy early" offer — a legitimately filed bankruptcy can\'t be deleted from your report before its legal timeframe for a fee. That\'s always a scam.',
+      },
+    ],
+    relatedTerms: ['Credit Rating', 'Counterparty Risk', 'Working Capital', 'Drawdown'],
+    faq: [
+      {
+        q: 'Does Chapter 13 look better on your credit report than Chapter 7?',
+        a: 'It\'s treated as somewhat less severe — Chapter 13 typically falls off your credit report after about 7 years versus up to 10 for Chapter 7 — but both are major negative marks while they\'re on your report, and lenders still see either one clearly.',
+      },
+      {
+        q: 'Can you get a credit card or car loan during the years bankruptcy is on your report?',
+        a: 'Usually yes, often sooner than people expect. Secured credit cards and some subprime auto loans are commonly available within a year or two of discharge, typically at higher rates or with a security deposit required, as long as you\'ve shown on-time payments since the filing.',
+      },
+      {
+        q: 'Does bankruptcy get rid of student loans?',
+        a: 'Almost never. Most federal and private student loans survive bankruptcy — discharging them requires proving "undue hardship" in a separate legal process that very few filers succeed at. If student debt is the main issue, income-driven repayment or forgiveness programs are usually the more realistic route.',
+      },
+      {
+        q: 'Does your score go back to normal once bankruptcy falls off your report?',
+        a: 'For most people, the score recovery happens well before the report timeline ends — the negative weight of a bankruptcy fades over the years you spend building positive history, even though the filing itself remains visible to lenders until its legal reporting window expires.',
+      },
+    ],
+  },
 ]
 
