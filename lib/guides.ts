@@ -8812,5 +8812,61 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'what-is-the-rule-of-72-how-does-compound-interest-work',
+    title: 'What Is the Rule of 72? The Shortcut for How Fast Your Money Doubles',
+    metaTitle: 'Rule of 72 Explained: How Fast Compound Interest Doubles Your Money',
+    description:
+      'The Rule of 72 is a mental-math shortcut for how long money takes to double at a given rate — here\'s the formula, real-number examples, and why it also works against you in debt.',
+    date: '2026-12-27',
+    category: 'Investing',
+    intro:
+      'Divide 72 by an interest rate and you get roughly how many years it takes money to double — no calculator, no spreadsheet, just one division. It sounds like a party trick, but it\'s actually the fastest way to feel the difference between a savings account, an index fund, and a credit card balance, since all three run on the exact same compounding math.',
+    sections: [
+      {
+        heading: 'The formula: 72 ÷ rate = years to double',
+        body: 'Take the annual growth rate as a plain number (not a decimal — use "7" for 7%, not "0.07") and divide it into 72. The answer is roughly how many years it takes a lump sum to double, assuming the rate stays constant and every bit of growth stays invested instead of being pulled out.\n\nExample: at a 7% annual return, 72 ÷ 7 ≈ 10.3 years to double. At 9%, 72 ÷ 9 = 8 years. You can also flip the formula around: divide 72 by the number of years you want and the result is roughly the rate you\'d need. Want your money to double in 6 years? You\'d need roughly a 12% annual return (72 ÷ 6 = 12) — which tells you instantly that doubling in 6 years isn\'t realistic from a savings account, but might be from stocks in an unusually strong stretch.',
+      },
+      {
+        heading: 'Why 72, specifically? The real math behind the shortcut',
+        body: 'The textbook-exact version of this math uses the natural logarithm of 2, which comes out to about 69.3% — that\'s the true constant for continuous compounding. 72 is a rounded stand-in that mathematicians and bankers settled on generations ago for one simple reason: it divides evenly by more whole numbers (2, 3, 4, 6, 8, 9, 12) than 69 or 70 do, which makes the mental math cleaner without losing much accuracy.\n\nThe approximation is most accurate for rates between roughly 6% and 10% — right in the range of a diversified stock portfolio\'s long-run historical average. Outside that band it drifts a bit: at very low rates (like a 1% savings account) it slightly understates the real doubling time, and at very high rates (like a maxed-out credit card) it slightly overstates it. For a gut-check estimate, it\'s close enough either way.',
+      },
+      {
+        heading: 'What this looks like with real money',
+        body: 'A typical traditional bank savings account paying around 0.05% APY would take roughly 1,440 years to double (72 ÷ 0.05) — which is really just a mathematical way of saying it never meaningfully will. A high-yield savings account paying 4% APY doubles in about 18 years (72 ÷ 4). A diversified stock index fund, using the market\'s long-run historical average of roughly 9%–10% annually before inflation, doubles in roughly 7 to 8 years (72 ÷ 9 ≈ 8, 72 ÷ 10 = 7.2).\n\nThat gap compounds on itself the longer the money sits. $1,000 in that 0.05% account is still basically $1,000 after 20 years. $1,000 in the index fund, doubling roughly every 7–8 years, has gone through two full doublings in that same stretch — somewhere around $4,000, before a single additional dollar was ever added.',
+      },
+      {
+        heading: 'The same math works against you in debt',
+        body: 'Compounding doesn\'t care whether it\'s helping you or hurting you — it runs on the exact same formula either direction. A credit card charging 24% APR would, in theory, double an untouched balance in roughly 3 years (72 ÷ 24) if no payments were ever made and interest just kept accruing on top of interest.\n\nReal credit cards compound daily rather than annually and most people make at least minimum payments, so an actual balance rarely doubles that cleanly — but the direction of the math is the same lesson the Rule of 72 teaches on the savings side, just flipped. A high rate left alone grows fast, whether that growth is your retirement account or your debt.',
+      },
+      {
+        heading: 'Why starting early beats contributing more — the two-investor example',
+        body: 'Say Investor A puts $200 a month into an index fund from age 18 to 28 — ten years, $24,000 total — then stops contributing entirely and just lets it ride untouched until age 65. Investor B waits until 28 to start, contributes the same $200 a month every year from 28 to 58 — thirty years, $72,000 total, three times as much money in — then also lets it sit until 65.\n\nAssuming a steady 8% annual return compounded monthly (a simplified, constant-rate assumption real markets never actually deliver, but useful for seeing the shape of it), Investor A ends up with roughly $700,000 at 65. Investor B, despite contributing three times as much cash, ends up with roughly $520,000. The ten extra years of compounding on Investor A\'s money did more work than $48,000 of extra contributions did for Investor B. That gap is the entire argument for starting young, even with small amounts.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. To estimate doubling time, divide 72 by the annual rate (as a whole number, like "7" for 7%).\n2. To find the rate needed to double in a target number of years, divide 72 by that number of years instead.\n3. Treat it as a quick estimate, not a precise forecast — it\'s most accurate for rates between roughly 6% and 10%.\n4. Apply the same math to debt — a high-APR balance left unpaid compounds just as fast, just against you.\n5. Remember it ignores taxes, fees, volatility, and any money added or withdrawn along the way — it only works cleanly on a lump sum left untouched at a constant rate.\n6. The real takeaway isn\'t the formula itself — it\'s that time in the market matters more than the size of any single contribution.',
+      },
+    ],
+    relatedTerms: ['Compound Interest', 'Inflation', 'Index Investing', 'Roth IRA'],
+    faq: [
+      {
+        q: 'Is the Rule of 72 exact?',
+        a: 'No — it\'s an approximation of a more precise logarithmic formula (which uses about 69.3 instead of 72). It\'s most accurate for annual rates between roughly 6% and 10%, and drifts slightly at very low or very high rates.',
+      },
+      {
+        q: 'Does the Rule of 72 apply to debt as well as investing?',
+        a: 'Yes. Compounding math works the same way regardless of whether it\'s growing your savings or growing a balance you owe — a high-interest debt left unpaid doubles on the same kind of timeline a high-return investment does.',
+      },
+      {
+        q: 'Why is it 72 and not some other number?',
+        a: '72 divides evenly by more small whole numbers (2, 3, 4, 6, 8, 9, 12) than the mathematically exact constant (about 69.3), which makes mental math much easier while staying close enough for a quick estimate.',
+      },
+      {
+        q: 'Can the Rule of 72 tell me exactly how much money I\'ll have?',
+        a: 'No — it only estimates how long a lump sum takes to double at a constant rate. It doesn\'t account for taxes, fees, market volatility, or any contributions and withdrawals along the way, so use it for quick comparisons, not a precise projection.',
+      },
+    ],
+  },
 ]
 
