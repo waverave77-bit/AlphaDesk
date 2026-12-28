@@ -8868,5 +8868,57 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: 'what-is-a-coverdell-esa-how-is-it-different-from-a-529-plan',
+    title: 'What Is a Coverdell ESA, and How Is It Different From a 529 Plan?',
+    metaTitle: 'Coverdell ESA vs. 529 Plan: What’s the Difference?',
+    description:
+      'A Coverdell ESA caps contributions at $2,000 a year but covers more K-12 expenses and gives you more investment control than a 529 — here’s the real comparison.',
+    date: '2026-12-28',
+    category: 'College Money',
+    intro:
+      'A Coverdell Education Savings Account sounds like a 529 plan’s cousin, and in some ways it is — both grow money tax-free for school. But the rules underneath are different enough that picking the wrong one, or not knowing the other exists, can cost you flexibility you didn’t need to give up.',
+    sections: [
+      {
+        heading: 'What a Coverdell ESA actually is',
+        body: 'A Coverdell Education Savings Account (ESA) is a tax-advantaged account built specifically to pay for someone’s education — contributions go in after-tax, the money grows completely tax-free, and withdrawals come out tax-free too as long as they’re spent on qualified education expenses. In that basic structure, it works a lot like a Roth IRA, except the tax-free withdrawals are earmarked for school instead of retirement.\n\nAnyone can open one for a child under 18 — a parent, grandparent, aunt, or family friend. It’s set up through a bank or brokerage, not a state program, which is the first big difference from a 529 plan: a 529 is run by a state with a fixed menu of investment portfolios, while a Coverdell ESA is just a regular investment account with special tax rules attached to it.',
+      },
+      {
+        heading: 'The $2,000-a-year limit — and who’s even allowed to contribute',
+        body: 'Here’s the number that defines the whole account: total contributions across everyone who contributes — parents, grandparents, whoever — can’t exceed $2,000 per child per year. That cap has stayed at $2,000 since 2002; unlike most IRS limits, it isn’t adjusted for inflation, so it buys a little less every year that passes. Compare that to a 529 plan, where most states allow six-figure lifetime contribution totals.\n\nThere’s also an income limit on who can contribute directly. Contributors phase out around $95,000–$110,000 of modified adjusted gross income filing single, or roughly $190,000–$220,000 filing jointly — above those ranges, you can’t contribute at all, and there’s no backdoor option like there is for a Roth IRA. One workaround families use: a grandparent whose own income falls under the limit can contribute even when the parents earn too much.',
+      },
+      {
+        heading: 'Where a Coverdell beats a 529: K-12 flexibility and investment control',
+        body: 'A 529 plan was built around college. A Coverdell ESA was built around education more broadly, and that shows up in two places. First, qualified K-12 expenses are generally wider for a Coverdell — tutoring, books, supplies, and certain technology can count, not just tuition. 529 plans have been expanding what K-12 costs they’ll cover tax-free too, but those rules have shifted more than once in recent years, so it’s worth checking current law rather than assuming either account covers a specific K-12 expense.\n\nSecond, a Coverdell ESA is typically self-directed — you can hold individual stocks, bonds, ETFs, or mutual funds, same as a regular brokerage account. A 529 plan locks you into a short list of pre-built portfolios chosen by the state administering it. If you want actual control over what the money is invested in instead of picking from a menu, the ESA gives you that.',
+      },
+      {
+        heading: 'Where it loses: the tiny cap, and the age-30 deadline',
+        body: 'The flexibility comes with real restrictions. Beyond the small contribution cap, the beneficiary generally has to be under 18 when contributions are made (unless they have special needs), and — this is the part people miss — the money has to be used by the time the beneficiary turns 30. Any balance left at 30 either gets rolled over tax-free to a different family member’s Coverdell ESA, or it’s distributed, with the earnings portion hit by ordinary income tax plus a 10% penalty.\n\nA 529 plan has no age-30 cutoff and no income limit on who can contribute, which is a big part of why it’s the default recommendation for most families saving for college — it can hold far more money and never forces a deadline. The two accounts aren’t mutually exclusive, either: it’s completely legal to fund both for the same kid, as long as you don’t use withdrawals from each to pay for the exact same expense.',
+      },
+      {
+        heading: 'Your checklist',
+        body: '1. Check your income against the phase-out range (roughly $95,000–$110,000 single, $190,000–$220,000 joint) before assuming you can contribute directly.\n2. Remember the cap is $2,000 total per child per year, combined across every contributor — coordinate with other relatives so nobody accidentally overshoots it.\n3. If you want K-12 expenses covered beyond tuition — tutoring, supplies, technology — a Coverdell is usually the more flexible account.\n4. If you want to invest in specific funds, stocks, or ETFs rather than a preset portfolio, open the ESA through a brokerage that allows self-directed investing.\n5. Use the money, roll it to another family member, or plan around it before the beneficiary turns 30 — leftover balances get taxed and penalized.\n6. For most families prioritizing college savings alone, a 529 plan’s higher limits make it the primary account, with a Coverdell ESA layered on top for extra K-12 flexibility.',
+      },
+    ],
+    relatedTerms: ['Mutual Fund', 'ETF', 'Diversification', 'Compound Interest', 'Index Investing'],
+    faq: [
+      {
+        q: 'Can you have both a Coverdell ESA and a 529 plan for the same kid?',
+        a: 'Yes. They’re not mutually exclusive — you just can’t use withdrawals from both accounts to pay for the exact same expense twice.',
+      },
+      {
+        q: 'What happens to Coverdell ESA money if it’s not used by age 30?',
+        a: 'The balance has to be rolled over tax-free to another family member’s Coverdell ESA, or distributed — in which case the earnings portion is taxed as ordinary income plus a 10% penalty.',
+      },
+      {
+        q: 'Is a Coverdell ESA better than a 529 plan?',
+        a: 'Not objectively better — just different. A 529 allows far larger contributions with no income limit, while a Coverdell offers more investment control and covers a wider range of K-12 expenses. Many families end up using both.',
+      },
+      {
+        q: 'Is there an income limit to contribute to a Coverdell ESA?',
+        a: 'Yes — contributions phase out around $95,000–$110,000 of modified adjusted gross income for single filers, and roughly $190,000–$220,000 for joint filers. There’s no backdoor option like there is for a Roth IRA.',
+      },
+    ],
+  },
 ]
 
